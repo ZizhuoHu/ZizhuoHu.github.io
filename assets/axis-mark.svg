@@ -1,16 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="260" viewBox="0 0 320 260">
-  <rect width="320" height="260" fill="none"/>
-  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="9" fill="none">
-    <path d="M150 145 L150 55" stroke="#114dff"/>
-    <path d="M150 55 L136 80 M150 55 L164 80" stroke="#114dff"/>
-    <path d="M150 145 L245 145" stroke="#00e648"/>
-    <path d="M245 145 L218 132 M245 145 L218 158" stroke="#00e648"/>
-    <path d="M150 145 L85 212" stroke="#ff2020"/>
-    <path d="M85 212 L93 180 M85 212 L118 203" stroke="#ff2020"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+  <rect width="320" height="320" fill="none"/>
+
+  <!-- A square frame centered on the shared coordinate origin. -->
+  <path d="M24 82V24h58 M24 238v58h58 M296 82V24h-58 M296 238v58h-58"
+        stroke="#ffd400" stroke-width="8" fill="none"/>
+
+  <!-- Three matching, long and slender axes sharing the exact origin (160,160). -->
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="6" fill="none">
+    <path d="M160 160V44 M160 44l-13 23 M160 44l13 23" stroke="#114dff"/>
+    <path d="M160 160H276 M276 160l-23-13 M276 160l-23 13" stroke="#00e648"/>
+    <path d="M160 160L78 242 M78 242l8-27 M78 242l27-8" stroke="#ff3b30"/>
   </g>
-  <text x="151" y="141" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#f5f7fb">Z</text>
-  <text x="150" y="42" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#114dff">A</text>
-  <text x="265" y="153" font-family="Arial" font-size="28" font-weight="700" fill="#00e648">A</text>
-  <text x="72" y="235" font-family="Arial" font-size="28" font-weight="700" fill="#ff2020">A</text>
-  <path d="M38 64v-32h56M38 196v32h56M286 64v-32h-56M286 196v32h-56" stroke="#ffd400" stroke-width="8" fill="none"/>
+
+  <!-- Z sits precisely at the shared origin. -->
+  <text x="160" y="160" text-anchor="middle" dominant-baseline="central"
+        font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#f5f7fb">Z</text>
+
+  <!-- Equal breathing room between every arrow tip and its axis label. -->
+  <text x="160" y="18" text-anchor="middle" dominant-baseline="central"
+        font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#114dff">A</text>
+  <text x="302" y="160" text-anchor="middle" dominant-baseline="central"
+        font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#00e648">A</text>
+  <text x="58" y="262" text-anchor="middle" dominant-baseline="central"
+        font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#ff3b30">A</text>
 </svg>
