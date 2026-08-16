@@ -1,0 +1,1053 @@
+{
+  "brand.name": "胡子琢",
+  "brand.fullName": "胡子琢（Isaac）",
+  "brand.nickname": "（Isaac）",
+  "brand.role": "关卡设计师",
+  "nav.aria": "主导航",
+  "nav.home": "首页",
+  "nav.portfolio": "作品集",
+  "nav.teamProjects": "团队项目",
+  "nav.individualProjects": "个人项目",
+  "nav.gaming": "游戏经历",
+  "nav.about": "关于我",
+  "nav.resume": "简历",
+  "nav.contact": "联系我",
+  "nav.menu": "菜单",
+  "nav.toggleAria": "展开或收起导航",
+  "lang.switcher": "语言选择",
+  "lang.zh": "中文",
+  "lang.en": "English",
+  "lang.zhAria": "切换为中文",
+  "lang.enAria": "切换为英文",
+  "project.neko.title": "猫本武士",
+  "project.neko.navTitle": "猫本武士",
+  "project.ravenholm.title": "半条命2：莱温霍姆之屋",
+  "project.lockdown.title": "半条命2：封锁",
+  "project.bridge.title": "雷神之锤3：断桥",
+  "common.projectInfo": "项目信息",
+  "common.fact.role": "职责",
+  "common.fact.development": "开发",
+  "common.fact.gameType": "游戏类型",
+  "common.fact.tools": "工具",
+  "common.projectGallery": "项目画廊",
+  "common.inspirationSources": "灵感来源",
+  "common.pageContents": "开发目录",
+  "common.overview": "项目概述",
+  "common.getLevel": "获取关卡",
+  "common.designGoals": "设计目标",
+  "common.designDetails": "设计细节",
+  "common.concept": "概念设计",
+  "common.blockout": "白盒搭建",
+  "common.iteration": "迭代",
+  "common.polish": "打磨",
+  "common.openCase": "查看项目 →",
+  "common.gameplayVideo": "游戏视频",
+  "common.levelWalkthrough": "关卡演示",
+  "common.pressPlay": "点击播放视频",
+  "common.projectGallery": "项目画廊",
+  "common.screenshots": "项目截图",
+  "common.clickEnlarge": "点击任意图片即可放大",
+  "common.mediaHint": "选择下方缩略图切换，点击大图放大",
+  "common.previousMedia": "上一项媒体",
+  "common.nextMedia": "下一项媒体",
+  "common.scrollMediaLeft": "向左滚动缩略图",
+  "common.scrollMediaRight": "向右滚动缩略图",
+  "common.developmentProcess": "开发流程",
+  "common.lightboxAria": "放大的项目图片",
+  "common.closeImage": "关闭大图",
+  "common.profileAlt": "胡子琢的个人照片",
+  "gaming.meta.title": "游戏经历｜胡子琢",
+  "gaming.meta.description": "胡子琢在网游、竞技、合作、生存、角色扮演与恐怖游戏中的长期游戏经历记录。",
+  "gaming.hero.kicker": "玩家经历档案 · 不只是游戏列表",
+  "gaming.hero.title": "小时游戏经历",
+  "gaming.hero.lede": "从竞技射击、非对称对抗，到合作生存、开放世界、角色扮演与恐怖游戏，长期而广泛的游玩经历为我的关卡设计建立了以玩家为中心的参考库。",
+  "gaming.overview.eyebrow": "代表性游戏时长",
+  "gaming.overview.title": "游戏经历概览",
+  "gaming.overview.note": "还有更多数不胜数的游戏经历，这里只是一些主流游戏的时长参考，并不代表我的全部游戏背景。",
+  "gaming.overview.more": "更多...",
+  "gaming.tier.aria": "从高到低的游戏时长颜色分级",
+  "gaming.tier.high": "高时长",
+  "gaming.tier.upper": "次高时长",
+  "gaming.tier.middle": "中等时长",
+  "gaming.tier.low": "低时长",
+  "gaming.proof.eyebrow": "游戏经历佐证",
+  "gaming.proof.title": "账号与收藏记录",
+  "gaming.proof.intro": "平台时长、赛季进度与游戏收藏截图，为上方的时长数据提供补充，也体现了游戏经历的广度与投入深度。",
+  "gaming.proof.aria": "游戏账号与收藏记录画廊",
+  "gaming.accounts.eyebrow": "平台账号",
+  "gaming.accounts.title": "账号记录",
+  "gaming.accounts.aria": "Steam 与 WeGame 账号记录",
+  "gaming.proof.lightboxAria": "放大的游戏经历记录",
+  "gaming.proof.steam.alt": "展示 784 款已拥有游戏、899 个 DLC、评测、徽章和收藏的 Steam 个人主页",
+  "gaming.proof.steam.caption": "Steam 个人页 · 784 款游戏 / 899 个 DLC",
+  "gaming.proof.wegame.alt": "展示 939 小时游玩时长与 15 款游戏的 WeGame 游戏库",
+  "gaming.proof.wegame.caption": "WeGame · 939 小时 / 15 款游戏",
+  "gaming.proof.codlibrary.alt": "游戏库中收藏的大量使命召唤系列作品",
+  "gaming.proof.codlibrary.caption": "使命召唤 · 系列大收藏",
+  "gaming.proof.codseason.alt": "展示多赛季巅峰记录的使命召唤黑色行动冷战进度页面",
+  "gaming.proof.codseason.caption": "黑色行动冷战 · 多赛季巅峰记录",
+  "gaming.proof.codchallenge.alt": "展示赛季等级与挑战完成情况的使命召唤黑色行动冷战进度页面",
+  "gaming.proof.codchallenge.caption": "黑色行动冷战 · 赛季挑战与进度",
+  "gaming.focus.eyebrow": "经历重点",
+  "gaming.focus.title": "游玩经历带给我的积累",
+  "gaming.focus.intro": "与其继续罗列更多游戏，下面六个方向更能说明这些玩家经历如何转化为我的关卡设计判断。",
+  "gaming.focus.imagePending": "主题图片之后补充",
+  "gaming.focus.fps.title": "使命召唤与 FPS 网游",
+  "gaming.focus.fps.body": "《使命召唤》是我投入最深的 FPS 系列。我完整经历了《使命召唤：黑色行动 冷战》的整个运营周期，累计游玩 624 小时、内容消费超过 3,000 元，并持续完成多个赛季的等级与挑战。长期游玩让我系统理解枪匠中射程、后坐力、机动性与开镜速度之间的取舍，也能从玩家视角分析多人地图的三线结构、交战距离、出生控制、高低差和侧翼回路；在 PVE 中，我重点观察循环路线、资源点、阶段目标与撤退压力如何组织战斗节奏。这些经验后来转化为我进行关卡布局、遭遇设计与资源经济判断的重要参考。",
+  "gaming.focus.fps.imageAlt": "展示玩家 ISAK 的使命召唤黑色行动7全场最佳画面",
+  "gaming.focus.fps.imageCaption": "黑色行动7 · 全场最佳记录",
+  "gaming.focus.soc.title": "SOC：生存开放世界建造",
+  "gaming.focus.soc.body": "《七日杀》《腐烂国度 2》等 SOC 游戏通过资源稀缺、基地成长、系统性威胁与高风险探索形成长期循环。这类经历帮助我理解开放世界如何维持持续动机、地标如何支撑导航，以及设计好的空间如何为玩家的涌现式故事保留余地。",
+  "gaming.focus.soc.imageAlt": "在腐烂国度 2 的生存任务中驾车穿越开放山谷",
+  "gaming.focus.soc.imageCaption": "腐烂国度 2 · 开放世界生存",
+  "gaming.focus.single.title": "角色扮演",
+  "gaming.focus.single.body": "《上古卷轴 5：天际》等角色扮演游戏扩展了我对任务节奏、世界叙事、探索回报、环境引导，以及战斗、发现与喘息之间情绪变化的参考。",
+  "gaming.focus.single.imageAlt": "上古卷轴 5 天际中位于昏暗地下空间的剧情对话场景",
+  "gaming.focus.single.imageCaption": "上古卷轴 5：天际 · 剧情与探索",
+  "gaming.focus.horror.title": "生存恐怖箱庭",
+  "gaming.focus.horror.body": "《生化危机》是我研究最深入的生存恐怖系列之一。通过全系列的长期体验与多周目通关，我逐步摸清了箱庭关卡如何利用主枢纽、锁钥关系、捷径回环与阶段性空间复用建立玩家的心智地图；有限背包、关键道具、谜题门槛和资源摆放又如何约束选择、制造回溯并调节紧张节奏。这些观察让我在自己的设计中更重视环境空间的重复利用、道具解谜对玩家行为的限制，以及“熟悉空间被重新解释”所带来的体验价值。",
+  "gaming.focus.horror.imageAlt": "Steam 游戏库中按成就完成度排列的生化危机系列收藏与多周目记录",
+  "gaming.focus.horror.imageCaption": "生化危机系列 · 箱庭、锁钥与空间复用",
+  "gaming.focus.coop.title": "合作聚会类",
+  "gaming.focus.coop.body": "从《PEAK》到《变色龙》，从《人类一败涂地》到《深岩银河》，我一直对合作聚会类游戏如何把规则、空间和玩家间的意外互动转化为共同快乐非常好奇。我会持续拆解其中的互相依赖、失误可见性、角色分工、物理喜剧与短循环奖励，观察关卡怎样鼓励沟通、救援和可分享的突发故事，并尝试把这些系统规律转化为自己的多人体验设计。",
+  "gaming.focus.coop.imageAlt": "PEAK 合作游戏中队友们共同拍摄的欢乐合影",
+  "gaming.focus.coop.imageCaption": "PEAK · 合作、意外与共享快乐",
+  "gaming.focus.indie.title": "还有更多的....独立游戏！",
+  "gaming.focus.indie.body": "从《INSIDE》到《Outer Wilds》，从《Severed Steel》到《Echo Point Nova》，我的 Steam 游戏库中接近一半都是独立游戏。它们常以一个鲜明机制、一种独特叙事方式或一次大胆的空间实验建立完整体验。这些不循惯例的设计理念深刻影响了我的关卡设计，让我更愿意从核心交互出发组织空间，以更少的内容制造更高的体验密度，并持续寻找玩家尚未习惯的新鲜表达。",
+  "gaming.focus.indie.imageAlt": "Outer Wilds 中色彩丰富的星系与行星探索景观",
+  "gaming.focus.indie.imageCaption": "Outer Wilds · 探索、好奇心与非常规设计",
+  "gaming.categories.eyebrow": "经历分类",
+  "gaming.categories.title": "网游与单机",
+  "gaming.categories.intro": "这份游戏经历可以从两个方向理解：由其他玩家共同塑造的在线系统，以及按照个人节奏探索的设计世界。",
+  "gaming.online.title": "网游与多人游戏",
+  "gaming.online.intro": "竞技 FPS、非对称对抗、战术射击、MOBA、大逃杀、合作撤离与持续型开放世界体验。",
+  "gaming.single.title": "单机与生存游戏",
+  "gaming.single.intro": "开放世界角色扮演、生存沙盒、系统化探索，以及动作恐怖战役体验。",
+  "gaming.hours": "小时",
+  "gaming.footer": "游戏经历 · 玩家参考库",
+  "gaming.game.bocw": "使命召唤：黑色行动冷战（BOCW）",
+  "gaming.game.dbd": "黎明杀机",
+  "gaming.game.delta": "三角洲行动",
+  "gaming.game.lol": "英雄联盟",
+  "gaming.game.crossfire": "穿越火线 / 穿越火线 HD",
+  "gaming.game.fortnite": "堡垒之夜（国服 + 国际服）",
+  "gaming.game.gta": "GTA Online",
+  "gaming.game.sevendays": "七日杀",
+  "gaming.game.stateofdecay": "腐烂国度 2",
+  "gaming.game.skyrim": "上古卷轴 5：天际周年版",
+  "gaming.game.mw": "使命召唤：现代战争（NMW）",
+  "gaming.game.csgo": "反恐精英：全球攻势",
+  "gaming.game.bo7": "使命召唤：黑色行动 7",
+  "gaming.game.drg": "深岩银河",
+  "gaming.game.resident": "生化危机全系列",
+  "gaming.game.gtfo": "GTFO",
+  "home.meta.title": "胡子琢｜关卡设计作品集",
+  "home.meta.description": "胡子琢的关卡设计作品集，展示 FPS、动作平台、单人及多人关卡项目。",
+  "home.hero.kicker": "设计游戏空间 · 塑造玩家体验",
+  "home.hero.subtitle": "专注于 <strong>FPS 空间</strong>、战斗节奏与清晰玩家动线的关卡设计师。",
+  "home.hero.lede": "我通过白盒搭建、持续迭代、空间可读性和细致的游玩节奏，创造清晰且富有表现力的战斗空间。",
+  "home.axis.alt": "关卡设计坐标轴标记",
+  "home.tag.focus.label": "专业方向",
+  "home.tag.focus.value": "FPS 战斗空间设计",
+  "home.tag.process.label": "核心能力",
+  "home.tag.process.value": "动线 · 节奏 · 空间可读性",
+  "home.tag.skill.label": "设计流程",
+  "home.tag.skill.value": "白盒 → 测试 → 迭代",
+  "home.tag.tools.label": "工具",
+  "home.tag.tools.value": "UE5 · Hammer · Radiant",
+  "home.capability.adapt.note": "迭代适应",
+  "home.capability.advanced.note": "深度推进",
+  "home.capability.architect.note": "构筑空间",
+  "home.capability.principle": "“3A”级关卡设计原则",
+  "home.work.label": "精选作品",
+  "home.work.title": "直接查看项目",
+  "home.work.intro": "通过导航或下方项目卡片，直接浏览团队、单人和多人关卡设计作品。",
+  "home.work.neko.type": "团队项目",
+  "home.work.neko.description": "2D 动作平台关卡设计，涵盖教学流程、陷阱布置及团队实现支持。",
+  "home.work.role": "关卡设计师",
+  "home.work.individualHeading": "个人项目",
+  "home.work.teamHeading": "团队项目",
+  "home.work.neko.cardTitle": "Neko Moto",
+  "home.work.engine.hammer": "Hammer++",
+  "home.work.engine.unity": "Unity",
+  "home.work.engine.radiant": "Radiant",
+  "home.work.neko.imageAlt": "Neko Moto 项目封面",
+  "home.work.ravenholm.imageAlt": "The House of Ravenholm 关卡封面",
+  "home.work.lockdown.imageAlt": "Lockdown 关卡封面",
+  "home.work.bridge.imageAlt": "Broken Bridge 竞技地图封面",
+  "home.work.ravenholm.type": "单人项目",
+  "home.work.ravenholm.description": "以恐怖氛围、环境机关、战斗空间和清晰推进为重点的《半衰期 2》关卡。",
+  "home.work.lockdown.type": "单人项目",
+  "home.work.lockdown.description": "围绕多层战斗空间、监禁氛围、路线变化和不断升级的压力设计的监狱关卡。",
+  "home.work.bridge.type": "Quake III 夺旗",
+  "home.work.bridge.description": "强调多层路线、中场风险、资源控制和垂直战斗的对称夺旗竞技场。",
+  "home.statement.label": "“3A”级关卡设计原则",
+  "home.statement.title": "适应 · 推进 · 构筑空间",
+  "home.statement.concept.title": "迭代适应",
+  "home.statement.concept.text": "根据试玩反馈灵活调整路线、节奏与引导，让设计持续贴近真实的玩家行为。",
+  "home.statement.blockout.title": "深度推进",
+  "home.statement.blockout.text": "从白盒到成品逐层验证并深化机制、遭遇与空间关系，而不是停留在第一版答案。",
+  "home.statement.iterate.title": "构筑空间",
+  "home.statement.iterate.text": "以动线、视线、高差和地标组织清晰空间，让每一次移动都服务于目标、选择与体验。",
+  "footer.home": "关卡设计作品集 · 已适配 GitHub Pages",
+  "about.meta.title": "关于我｜胡子琢",
+  "about.meta.description": "关卡设计师胡子琢的专业介绍。",
+  "about.hero.crumb": "关于我",
+  "about.hero.title": "设计师简介",
+  "about.hero.lede": "面向招聘者、教师及合作伙伴的专业介绍。",
+  "about.summary": "专注 FPS 空间、战斗节奏、多人动线和快速白盒迭代的关卡设计师。",
+  "about.bio.1": "我目前在 SMU Guildhall 学习关卡设计，重点关注 FPS 空间、多人动线、合作关卡、战斗节奏以及清晰的白盒迭代。",
+  "about.bio.2": "我的设计目标是让玩家快速理解目标、判断战斗压力、做出有意义的路线选择，并获得清晰的阶段性推进体验。",
+  "about.bio.3": "在研究生学习之前，我参与过 FPS 武器配置、平衡测试、战斗反馈、缺陷记录和设计沟通等相关工作。",
+  "about.focus.label": "设计方向",
+  "about.focus.value": "FPS 关卡、战斗遭遇、合作 PvE 空间及多人地图布局。",
+  "about.process.label": "工作流程",
+  "about.process.value": "概念、白盒、试玩、迭代、打磨与设计文档。",
+  "about.tools.label": "使用工具",
+  "about.tools.value": "Unreal Engine、Blueprint、Hammer++、Source Engine、Radiant、Unity 和 Adobe Illustrator。",
+  "about.personal.meta.title": "关于胡子琢｜个人兴趣与游戏经历",
+  "about.personal.meta.description": "胡子琢的个人介绍、游戏经历、收藏爱好与电影兴趣。",
+  "about.personal.hero.crumb": "关于我",
+  "about.personal.hero.name": "我，胡子琢，",
+  "about.personal.hero.nickname": "'Isaac'",
+  "about.personal.hero.lede": "我喜欢和不同文化背景的人沟通交流，这总是能让我保持心情愉快。",
+  "about.personal.photo.alt": "胡子琢在车内手持道具枪的生活照片",
+  "about.personal.photo.title": "引擎之外",
+  "about.personal.photo.caption": "游戏、收藏、电影，以及和朋友分享这些热爱的时刻。",
+  "about.personal.hobbies.eyebrow": "个人兴趣",
+  "about.personal.hobbies.title": "关卡设计之外的我",
+  "about.personal.hobbies.intro": "关卡设计之外，我的兴趣依然围绕互动、收藏与类型电影展开。它们也不断为我的设计提供新的参考。",
+  "about.personal.fps.kicker": "第一爱好",
+  "about.personal.fps.title": "FPS 游戏，尤其是《使命召唤》",
+  "about.personal.fps.body": "我长期体验 FPS 游戏，尤其喜欢《使命召唤》系列。我会关注武器手感、地图路线、交战距离、移动节奏与多人模式如何共同塑造即时体验。",
+  "about.personal.fps.link": "查看游戏经历 →",
+  "about.personal.transformers.kicker": "收藏档案",
+  "about.personal.transformers.title": "变形金刚收藏",
+  "about.personal.transformers.body": "我喜欢收藏变形金刚，也会留意不同版本在造型、机械结构、阵营设定与视觉语言上的设计差异。",
+  "about.personal.transformers.galleryTitle": "变形金刚收藏画廊",
+  "about.personal.transformers.galleryStatus": "8 张收藏照片",
+  "about.personal.transformers.galleryAria": "变形金刚收藏照片画廊",
+  "about.personal.transformers.lightboxAria": "放大的变形金刚收藏照片",
+  "about.personal.transformers.photo1.alt": "陈列架上的擎天柱、大黄蜂与其他变形金刚模型",
+  "about.personal.transformers.photo1.caption": "收藏阵容",
+  "about.personal.transformers.photo2.alt": "摆出战斗姿势的经典版擎天柱模型",
+  "about.personal.transformers.photo2.caption": "擎天柱 · 战斗姿态",
+  "about.personal.transformers.photo3.alt": "挥手的红蓝经典版擎天柱模型",
+  "about.personal.transformers.photo3.caption": "擎天柱 · 经典版",
+  "about.personal.transformers.photo4.alt": "收藏盒前摆出动作的大黄蜂模型",
+  "about.personal.transformers.photo4.caption": "大黄蜂 · 电影版",
+  "about.personal.transformers.photo5.alt": "手持武器摆出战斗姿态的电影版擎天柱模型",
+  "about.personal.transformers.photo5.caption": "擎天柱 · 电影版",
+  "about.personal.transformers.photo6.alt": "直升机形态的眩晕变形金刚模型",
+  "about.personal.transformers.photo6.caption": "眩晕 · 直升机形态",
+  "about.personal.transformers.photo7.alt": "机器人形态眩晕模型的面部与上身特写",
+  "about.personal.transformers.photo7.caption": "眩晕 · 机器人形态",
+  "about.personal.transformers.photo8.alt": "与长剑、枪械和载具配件一同展示的绿色弹簧模型",
+  "about.personal.transformers.photo8.caption": "弹簧 · 武器配件展示",
+  "about.personal.horror.kicker": "银幕兴趣",
+  "about.personal.horror.title": "恐怖与砍杀电影",
+  "about.personal.horror.body": "我也很喜欢恐怖与砍杀电影，尤其是《月光光心慌慌》《德州电锯杀人狂》和《异形》等作品。悬念、空间、追逐与视觉构图，也是我观察关卡氛围与玩家压力的重要参考。",
+  "footer.about": "关于我 · 关卡设计师",
+  "contact.meta.title": "联系我｜胡子琢",
+  "contact.meta.description": "关卡设计师胡子琢的联系方式。",
+  "contact.hero.crumb": "联系方式",
+  "contact.hero.title": "与我联系",
+  "contact.hero.lede": "欢迎就作品集、关卡设计机会或项目合作与我联系。",
+  "contact.email.title": "邮箱",
+  "contact.email.text": "用于作品集、项目合作或职业相关咨询。",
+  "contact.linkedin.title": "LinkedIn",
+  "contact.linkedin.text": "欢迎通过 LinkedIn 与我建立联系。",
+  "contact.website.title": "B站主页",
+  "contact.website.text": "在哔哩哔哩查看我的关卡设计与游戏视频。",
+  "contact.website.button": "Bilibili",
+  "contact.location.title": "所在地",
+  "contact.location.text": "美国德克萨斯州达拉斯 · 南卫理公会大学（SMU）",
+  "contact.location.mapButton": "Google 地图 · 校园地址",
+  "contact.barcodeAlt": "装饰性条形码图案",
+  "footer.contact": "联系我 · 作品集",
+  "resume.meta.title": "简历｜胡子琢",
+  "resume.meta.description": "胡子琢的关卡设计简历，重点方向包括 FPS 空间、战斗节奏与多人动线。",
+  "resume.hero.crumb": "个人简历",
+  "resume.hero.title": "经历与技能",
+  "resume.hero.lede": "专注 FPS 空间、多人动线、战斗节奏和快速白盒迭代的关卡设计师。",
+  "resume.download": "下载英文简历（PDF）↓",
+  "resume.contact.title": "联系方式",
+  "resume.contact.location": "美国得克萨斯州达拉斯",
+  "resume.tools.title": "工具与软件",
+  "resume.tools.ue": "Unreal Engine 5",
+  "resume.tools.blueprint": "Blueprint 脚本",
+  "resume.tools.hammer": "Hammer / Hammer++",
+  "resume.tools.radiantBo3": "Radiant / BO3 Mod Tools",
+  "resume.tools.radiantQ3": "Radiant / Quake III Tools",
+  "resume.tools.unity": "Unity",
+  "resume.tools.creation": "Creation Kit",
+  "resume.tools.illustrator": "Adobe Illustrator",
+  "resume.tools.photoshop": "Adobe Photoshop",
+  "resume.skills.title": "设计技能",
+  "resume.skills.fps": "FPS 关卡设计",
+  "resume.skills.multiplayer": "多人地图布局",
+  "resume.skills.flow": "玩家动线设计",
+  "resume.skills.cover": "掩体布置",
+  "resume.skills.verticality": "垂直空间设计",
+  "resume.skills.routes": "路线规划",
+  "resume.skills.blockout": "灰盒 / 白盒搭建",
+  "resume.skills.coop": "合作 PvE 关卡设计",
+  "resume.languages.title": "语言能力",
+  "resume.languages.english": "英语 — 流利",
+  "resume.languages.mandarin": "普通话 — 母语水平",
+  "resume.languages.japanese": "日语 — 基础",
+  "resume.profile.title": "个人简介",
+  "resume.profile.text": "专注 FPS 空间、多人动线、战斗节奏和快速白盒迭代的关卡设计师。目前在 SMU Guildhall 学习关卡设计，并曾在腾讯北极光项目 <em>Rules of Engagement: The Grey State</em> 中积累专业 FPS 战斗设计经验。熟悉 Unreal Engine、Blueprint、Hammer++、Source Engine、Quake III 工具及 Radiant 工作流程。",
+  "resume.work.title": "工作经历",
+  "resume.work.tencent.company": "中软国际 / 腾讯北极光工作室",
+  "resume.work.tencent.role": "初级战斗设计师（合同）· 中国上海",
+  "resume.work.tencent.date": "2024 — 2025",
+  "resume.work.tencent.1": "配置武器数据、枪械改装系统、配件数据库、弹药行为、投掷物并测试换弹动画。",
+  "resume.work.tencent.2": "在 Unreal Engine 中导入并配置弹匣、配件等武器相关资产。",
+  "resume.work.tencent.3": "参与版本测试、战斗反馈、缺陷记录以及 PvP / PvE 射击玩法讨论。",
+  "resume.work.boxshot.company": "SMU Guildhall 毕业项目 — Box Shot",
+  "resume.work.boxshot.role": "关卡设计师",
+  "resume.work.boxshot.date": "2026 — 2027",
+  "resume.work.boxshot.1": "为团队开发的 Unreal Engine 战斗解谜游戏设计关卡布局、解谜空间和敌人遭遇。",
+  "resume.work.boxshot.2": "使用 Unreal Engine 与 Blueprint 搭建可玩白盒，支持战斗互动、谜题逻辑和玩家推进。",
+  "resume.work.hamster.company": "SMU Guildhall 毕业项目 — Hamster Ballin'",
+  "resume.work.hamster.role": "赛道设计师",
+  "resume.work.hamster.date": "2026",
+  "resume.work.hamster.1": "设计赛车游戏赛道路段，重点关注移动节奏、障碍布置、弯道可读性和导航。",
+  "resume.work.hamster.2": "在 Unreal Engine 中搭建并打磨环境，提升赛道清晰度与即时游玩体验。",
+  "resume.education.title": "教育经历",
+  "resume.education.master.degree": "互动技术硕士",
+  "resume.education.master.school": "关卡设计方向 · SMU Guildhall",
+  "resume.education.master.date": "2025 — 2027",
+  "resume.education.expected": "预计毕业",
+  "resume.education.bachelor.degree": "数字媒体技术学士",
+  "resume.education.bachelor.school": "福建师范大学 · 中国福建福州",
+  "resume.education.bachelor.date": "2020 — 2024",
+  "footer.resume": "简历 · 网页版",
+  "neko.meta.title": "猫本武士｜胡子琢",
+  "neko.meta.description": "胡子琢参与设计的团队 2D 动作平台项目 Neko Moto。",
+  "neko.fact.role": "关卡设计 / 系统设计",
+  "neko.fact.development": "四人团队 / 8 周 / 约 300 小时",
+  "neko.fact.gameType": "2D 平台跳跃 / 快节奏 / 困难",
+  "neko.fact.tools": "Unity 2D",
+  "neko.inspiration.summary": "核心体验参考《武士零》的高速斩击、一击攻防与短时间决策，并将这种节奏转化为平台穿越、敌人编组和能力教学之间的连续推进。",
+  "neko.inspiration.intro": "项目的灵感并非停留在风格模仿，而是在 Demo 测试中逐步转化为战斗、移动和视觉三条明确的设计方向。",
+  "neko.inspiration.1.title": "保留弹反，取消时间减缓",
+  "neko.inspiration.1.text": "最初设想是一款一命过关的 2D 快节奏动作游戏。战斗参考《武士零》的弹反机制，但主动去除时间减缓，让玩家必须在正常速度下判断攻击、完成弹反并立即反击。目标是减少等待与试探，让每次交锋更直接、更爽快。",
+  "neko.inspiration.1.alt": "《武士零》中角色在霓虹工业场景内进行近距离战斗",
+  "neko.inspiration.2.title": "用二段跳和高差改善移动",
+  "neko.inspiration.2.text": "初期 Demo 表明，只有基础跳跃时，移动过程缺少选择，平台段落很快变得重复。我们因此参考《空洞骑士》的空中机动，加入二段跳，并通过不同高度、宽度和间距的平台重新组织路线，让玩家能在战斗间主动选择起跳时机、落点和接敌角度。",
+  "neko.inspiration.2.alt": "《空洞骑士》中角色位于具有明显高差的纵向平台空间",
+  "neko.inspiration.3.title": "以霓虹夜城统一视觉方向",
+  "neko.inspiration.3.text": "美学目标结合《武士零》与《迈阿密热线》的夜幕都市：以深色环境承托高饱和霓虹、招牌和危险反馈。视觉不仅营造冷峻而暴烈的都市气质，也让敌人、交互物和前进方向在高速行动中保持清晰。",
+  "neko.inspiration.3.alt": "《迈阿密热线》以黑色背景和高饱和霓虹文字构成的视觉画面",
+  "neko.hero.crumb": "团队项目 · Unity 2D",
+  "neko.hero.lede": "一款团队开发的 2D 动作平台游戏，重点关注清晰推进、教学流程、陷阱布置和快节奏动作平台体验。",
+  "neko.hero.getGame": "获取游戏",
+  "neko.info.1": "Unity 2D · 团队项目",
+  "neko.info.2": "职责：关卡设计师",
+  "neko.info.3": "动作平台游戏",
+  "neko.overview": "《猫本武士》是一款受《武士零》（Katana ZERO）启发的团队 2D 动作平台游戏，以快速斩击、冲刺和子弹弹反构成一对多战斗。我负责关卡 2、4、5 的设计，围绕机制教学、综合挑战与最终能力检验组织难度曲线。",
+  "neko.goals": "关卡需要以短而密集的战斗段落制造武士式力量感，同时让敌人位置、平台高差和致命铁丝网迫使玩家在斩击、冲刺、闪避与弹反之间快速决策。失败后的重试成本保持较低，让高难度建立在学习与掌握上。",
+  "neko.video.title": "官方预告片",
+  "neko.video.iframeTitle": "Neko Moto 官方预告片",
+  "neko.gallery.1.alt": "Neko Moto 宣传海报",
+  "neko.gallery.1.caption": "宣传海报",
+  "neko.gallery.2.alt": "两名角色战斗的 Neko Moto 主视觉图",
+  "neko.gallery.2.caption": "主视觉图",
+  "neko.gallery.3.alt": "《猫本武士》关卡 2 全图，展示弹反教学、垂直平台和致命铁丝网",
+  "neko.gallery.3.caption": "关卡 2 · 弹反教学",
+  "neko.gallery.4.alt": "《猫本武士》关卡 4 全图，展示夹击、陷阱和垂直移动",
+  "neko.gallery.4.caption": "关卡 4 · 综合考验",
+  "neko.gallery.5.alt": "《猫本武士》关卡 5 全图，展示双建筑路线和最终敌人配置",
+  "neko.gallery.5.caption": "关卡 5 · 最终考验",
+  "neko.process.label": "团队开发流程",
+  "neko.process.title": "从核心方向到负责关卡",
+  "neko.process.intro": "团队先确定快速战斗、孤身对抗敌群和浪人对黑帮的核心方向。我随后将这些目标落实到关卡 2、4、5，让机制从明确教学逐步过渡到综合运用和最终高压考验。",
+  "neko.process.1.title": "团队头脑风暴",
+  "neko.process.1.text": "团队没有立即锁定方案，而是先发散探索类型、移动系统、角色、主题、战斗方式、视觉方向和技术限制。我从关卡设计角度提出玩家如何移动、学习、识别危险并逐步接受挑战等问题。",
+  "neko.process.1.alt": "探索 Neko Moto 概念、移动、玩法、故事、美术和技术挑战的团队思维导图",
+  "neko.process.1.caption": "头脑风暴 · 扩展设计空间",
+  "neko.process.2.title": "概念筛选与草图",
+  "neko.process.2.text": "比较团队方案后，我们将方向收敛为 2D 动作平台游戏。我通过快速草图，把移动与战斗设想转化为高低差、墙面穿越、平台序列、敌人位置和循序渐进的教学空间。",
+  "neko.process.2.alt": "探索平台空间和游戏概念的白板草图",
+  "neko.process.2.caption": "概念草图 · 将想法转化为空间",
+  "neko.process.3.title": "关卡 2：教授弹反与垂直移动",
+  "neko.process.3.text": "关卡开头正式说明可用斩击弹回子弹，并通过上下分层的平台、远程敌人与致命铁丝网强化教学。玩家既能直接进攻，也能利用弹反击杀枪手，在风险较低的环境中理解核心战斗选择。",
+  "neko.process.3.alt": "《猫本武士》关卡 2 全图，展示分层平台、远程敌人和底部致命铁丝网",
+  "neko.process.3.caption": "关卡 2 · 弹反教学与垂直路线",
+  "neko.process.4.title": "关卡 4：第一次综合能力考验",
+  "neko.process.4.text": "这一关不再介绍新机制，而是组合垂直移动、铁丝网陷阱和多方向夹击。左右枪手与近战敌人要求玩家保持冷静，跨越陷阱的冲刺段和三名远程敌人的交叉火力则开始检验空中控制与目标优先级。",
+  "neko.process.4.alt": "《猫本武士》关卡 4 全图，展示施工脚手架、垂直平台、敌人夹击和铁丝网陷阱",
+  "neko.process.4.caption": "关卡 4 · 夹击、陷阱与精准操作",
+  "neko.process.5.title": "关卡 5：最终技能整合",
+  "neko.process.5.text": "最终关卡横跨两栋建筑：玩家先向上推进并跃上屋顶，再进入右侧建筑一路向下。密集敌群、不同角度的远程火力和最终五名枪手加一名近战敌人的连续战，要求玩家整合移动、斩击、冲刺、闪避与弹反。",
+  "neko.process.5.alt": "《猫本武士》关卡 5 全图，展示两栋建筑间的长距离路线与密集敌人配置",
+  "neko.process.5.caption": "关卡 5 · 双建筑终局与全技能检验",
+  "footer.neko": "Neko Moto · 团队项目",
+  "raven.meta.title": "半条命2：莱温霍姆之屋｜胡子琢",
+  "raven.meta.description": "胡子琢设计的《半衰期 2》单人关卡项目 The House of Ravenholm。",
+  "raven.fact.role": "关卡设计 / 玩法脚本",
+  "raven.fact.development": "单人 / 8 周 / 120 小时",
+  "raven.fact.gameType": "单人 FPS / 微恐 / 解谜",
+  "raven.fact.tools": "Hammer++ / Source Engine",
+  "raven.inspiration.intro": "设计以《半条命2》莱温霍姆的资源逻辑为基础：重复利用紧凑住宅空间，并鼓励玩家使用陷阱、锯片和其他可交互环境物件节省弹药。三项外部参考进一步确定了微恐氛围、终局惊吓和项目命名。",
+  "raven.inspiration.1.title": "用熟悉空间积累微恐压力",
+  "raven.inspiration.1.text": "《生化危机1 重制版》的住宅空间启发了低照度、受限视野和缓慢揭示威胁的处理。《莱温霍姆之屋》让玩家从不同楼层和状态重复经过同一批房间，使熟悉的空间在敌人、入口与照明变化后产生新的不安。",
+  "raven.inspiration.1.alt": "《生化危机1 重制版》中昏暗狭窄的住宅房间与敌人遭遇",
+  "raven.inspiration.2.title": "用地板坍塌打断探索节奏",
+  "raven.inspiration.2.text": "终局的地板断裂既是对经典生存恐怖桥段的致敬，也是一次主动的节奏切换。玩家从谨慎探索突然跌入充满怪物的房间，安全距离被瞬间清空，必须立刻调用此前学会的环境战斗手段脱身。",
+  "raven.inspiration.2.alt": "生存恐怖游戏中角色接近即将坍塌的室内地板",
+  "raven.inspiration.3.title": "名称来自《死亡之屋》",
+  "raven.inspiration.3.text": "“The House of Ravenholm”直接借用了世嘉光枪射击游戏《The House of the Dead》的命名结构。这个名字既点明了住宅舞台和尸潮主题，也保留了一点直接、夸张的街机恐怖气质。",
+  "raven.inspiration.3.alt": "世嘉光枪射击游戏《The House of the Dead 2》的标题画面",
+  "raven.hero.crumb": "单人 FPS · Half-Life 2",
+  "raven.hero.lede": "一张围绕恐怖氛围、环境机关、近距离战斗以及由室内逐步升级至室外的自制《半衰期 2》关卡。",
+  "raven.info.1": "Hammer++ · Source 2013 SP",
+  "raven.info.2": "职责：关卡设计师",
+  "raven.info.3": "单人 FPS",
+  "raven.overview": "《莱温霍姆之屋》是对《半条命 2》“我们不去莱温霍姆”章节的补充关卡。戈登进入城镇边缘一座已失守的抵抗组织宅邸，从花园逐层探索至屋顶，并在爆炸后沿燃烧的原路撤离。有限弹药促使玩家利用重力枪、锯片、爆炸桶和风扇机关对抗普通、快速与剧毒僵尸。",
+  "raven.goal.1.title": "让紧凑住宅被多次复用",
+  "raven.goal.1.text": "通过楼层连接、回环和状态变化，让同一房间承担探索、战斗与逃生等不同用途。",
+  "raven.goal.2.title": "把环境物件纳入弹药经济",
+  "raven.goal.2.text": "用锯片、风扇陷阱、爆炸物和重力枪物件提供替代杀敌方案，减少对枪械弹药的依赖。",
+  "raven.goal.3.title": "用克制手段建立微恐",
+  "raven.goal.3.text": "依靠遮挡视线、低照度、声音预告和延迟揭示制造紧张，而不是持续堆叠敌人。",
+  "raven.goal.4.title": "用坍塌事件改变终局节奏",
+  "raven.goal.4.text": "让地板突然断裂，把可控探索转为近距离怪群求生，并检验玩家已掌握的环境战斗能力。",
+  "raven.pill.scripting": "脚本逻辑",
+  "raven.video.title": "作品集视频",
+  "raven.video.iframeTitle": "The House of Ravenholm 关卡设计作品集视频",
+  "raven.gallery.label": "关卡画廊",
+  "raven.gallery.1.alt": "包含环境机关的 Ravenholm 庭院",
+  "raven.gallery.1.caption": "庭院机关",
+  "raven.gallery.2.alt": "Ravenholm 车辆与木箱储藏区",
+  "raven.gallery.2.caption": "储藏路线",
+  "raven.gallery.3.alt": "Ravenholm 入口附近的火焰遭遇",
+  "raven.gallery.3.caption": "火焰遭遇",
+  "raven.gallery.4.alt": "使用燃料罐的室内环境谜题",
+  "raven.gallery.4.caption": "室内危险",
+  "raven.gallery.5.alt": "仓库路线与环境谜题",
+  "raven.gallery.5.caption": "仓库路线",
+  "raven.gallery.6.alt": "Ravenholm 庭院高处俯瞰",
+  "raven.gallery.6.caption": "庭院总览",
+  "raven.gallery.7.alt": "从室内望向庭院的视线",
+  "raven.gallery.7.caption": "室内视线",
+  "raven.gallery.8.alt": "Ravenholm 花园中的僵尸遭遇",
+  "raven.gallery.8.caption": "花园遭遇",
+  "raven.gallery.9.alt": "室内房间的火焰战斗",
+  "raven.gallery.9.caption": "室内战斗",
+  "raven.gallery.10.alt": "The House of Ravenholm 关卡全景",
+  "raven.gallery.10.caption": "关卡总览",
+  "raven.process.title": "从规划到可玩空间",
+  "raven.process.intro": "开发以 LDD 为初始基线，但不机械执行文档。我在每个里程碑重新评估范围、空间效率、遭遇完整度与叙事可信度：先用白盒暴露规模风险，再逐步锁定玩法、外部动线和最终美术细节。",
+  "raven.process.1.title": "关卡设计文档",
+  "raven.process.1.text": "初版 LDD 以三层住宅为框架，明确关键路径、房间功能、垂直转换、陷阱教学、敌人组合与资源投放。它为制作提供范围基线，也成为后续判断哪些空间必须保留、哪些设计可以删减的依据。",
+  "raven.process.1a.alt": "展示路线、遭遇、机关和补给的一层关卡设计文档",
+  "raven.process.1a.caption": "一层 · 路线与遭遇规划",
+  "raven.process.1b.alt": "展示路线、遭遇、机关和补给的二至三层关卡设计文档",
+  "raven.process.1b.caption": "二至三层 · 路线与遭遇规划",
+  "raven.process.2.title": "白盒",
+  "raven.process.2.text": "白盒首先确定整张地图的边界、房屋占地和基础房间构造，并用完整俯视图检查连接关系与行进距离。这个阶段也暴露出关键范围问题：原定三层结构带来了过多房间与遭遇节点，按排期无法在保证质量的前提下完成。",
+  "raven.process.2.alt": "Ravenholm 庭院早期白盒俯视图",
+  "raven.process.2.caption": "白盒实机 · 房间尺度与基础动线",
+  "raven.process.2.overview.alt": "Hammer++ 中展示三层住宅初始规模、全部房间与庭院边界的白盒俯视总览",
+  "raven.process.2.overview.caption": "白盒总览 · 确认地图规模并识别三层方案的范围风险",
+  "raven.process.3.title": "初始玩法",
+  "raven.process.3.text": "针对白盒暴露的范围风险，我删除第三层并缩小部分冗余房间，把制作重心转向两层空间的玩法密度。随后加入火焰与锯片陷阱，完成各房间的敌人配置、触发逻辑和资源投放，使整条室内路线具备连续可玩的战斗节奏。",
+  "raven.process.3.alt": "包含早期遭遇和穿越元素的初始玩法版本",
+  "raven.process.3.caption": "初始玩法 · 陷阱、敌人与房间遭遇落地",
+  "raven.process.3.overview.alt": "Hammer++ 中展示删去第三层并缩小房间后的初始玩法俯视总览",
+  "raven.process.3.overview.caption": "初始玩法总览 · 收缩范围并完成室内战斗填充",
+  "raven.process.4.title": "玩法完成",
+  "raven.process.4.text": "玩法完成阶段锁定所有室内遭遇，并重做原本空旷的外部院落。电网将玩家与女主角分隔，迫使玩家绕行探索、寻找重逢路径；灯光、构图与地标承担方向提示。同时替换房屋材质并补充环境细节，让内外空间从功能灰盒过渡为可信场景。",
+  "raven.process.4.alt": "完整战斗与穿越路线已实现的玩法完成版本",
+  "raven.process.4.caption": "玩法完成 · 室内外路线与遭遇全部可玩",
+  "raven.process.4.interior.alt": "Hammer++ 中展示玩法完成阶段两层室内房间、陷阱与敌人配置的俯视图",
+  "raven.process.4.interior.caption": "玩法完成 · 两层室内遭遇与陷阱覆盖",
+  "raven.process.4.courtyard.alt": "Hammer++ 中展示电网分隔、探索路线与视觉引导的院落俯视图",
+  "raven.process.4.courtyard.caption": "外部重构 · 电网分隔、绕行探索与方向引导",
+  "raven.process.5.title": "美术阶段",
+  "raven.process.5.text": "美学阶段集中调整院落比例、边界和视线层次，并开始用废弃车辆填充外部空间。车辆既强化莱温霍姆的衰败感，也形成更自然的空间分区与视觉遮挡；所有布置都以不破坏既有探索路线和电网引导为前提。",
+  "raven.process.5.alt": "加入建筑、道具、植被与灯光的美术版本",
+  "raven.process.5.caption": "美学阶段 · 材质、道具与氛围建立",
+  "raven.process.5.overview.alt": "Hammer++ 中展示废弃车辆、喷泉、院墙与房屋材质调整的美学阶段俯视图",
+  "raven.process.5.overview.caption": "院落美学 · 用废车完善构图、遮挡与废墟叙事",
+  "raven.process.6.title": "准备发布",
+  "raven.process.6.text": "RTM 阶段把剧情前因真正落实到空间中：完成车祸现场、被车辆撞开的墙体、车库与连接车库的道路，使玩家的进入路径和建筑破坏都有明确因果。随后补充大量建筑、道具、灯光与环境叙事细节，并完成碰撞、脚本和完整通关检查。",
+  "raven.process.6.alt": "完成后的 Ravenholm 关卡发布候选版本",
+  "raven.process.6.caption": "准备发布 · 车祸现场、车库道路与最终环境细节",
+  "raven.process.6.indoor.alt": "Hammer++ 中展示房间、遭遇、触发器和机关覆盖的莱温霍姆之屋室内俯视图",
+  "raven.process.6.indoor.caption": "室内 · 房间、遭遇与脚本覆盖",
+  "raven.process.6.outdoor.alt": "Hammer++ 中展示花园、废车场和室外战斗路线的莱温霍姆之屋外部总览",
+  "raven.process.6.outdoor.caption": "室外 · 花园、废车场与逃生路线",
+  "raven.process.6.skybox.alt": "Hammer++ 中环绕关卡边界布置的莱温霍姆城市天空盒建筑",
+  "raven.process.6.skybox.caption": "天空盒 · 延伸莱温霍姆城市边界",
+  "raven.spatial.label": "关卡结构",
+  "raven.spatial.title": "室内、室外与城市边界",
+  "raven.spatial.intro": "三张总览展示关卡如何把宅邸内部、花园与废车场的外部路线，以及承接莱温霍姆氛围的城市天空盒组织为一个连续空间。",
+  "footer.raven": "The House of Ravenholm · 单人 FPS",
+  "lockdown.meta.title": "半条命2：封锁｜胡子琢",
+  "lockdown.meta.description": "胡子琢设计的《半条命2》单人监狱关卡《封锁》，以力场解谜、牢房战斗和贯穿全程的直升机追猎为核心。",
+  "lockdown.fact.role": "关卡设计 / 玩法脚本",
+  "lockdown.fact.development": "单人 / 6 周 / 100 小时",
+  "lockdown.fact.gameType": "单人 FPS / 战斗与追逐",
+  "lockdown.fact.tools": "Hammer++ / Source Engine",
+  "lockdown.inspiration.intro": "三项参考分别确定了关卡的追猎节奏、力量反转和建筑语言：直升机先作为无法处理的持续威胁，最终再变成玩家能够亲手击落的目标。",
+  "lockdown.inspiration.1.title": "让直升机始终悬在玩家头顶",
+  "lockdown.inspiration.1.text": "《使命召唤4》的直升机段落启发了持续追杀的压迫感。直升机不只在单一战斗中出现，而是通过远处目视、旋翼声和反复扫射贯穿流程，让玩家始终预判下一次暴露与追击。",
+  "lockdown.inspiration.1.alt": "《使命召唤4》中直升机在公路上方压制地面角色的场景",
+  "lockdown.inspiration.2.title": "把逃亡积累成最终反击",
+  "lockdown.inspiration.2.text": "《半条命2：失落的海岸线》提供了 RPG 对抗直升机的终局参考。《封锁》先剥夺反击手段，迫使玩家依靠掩体逃生；到外院再交付 RPG 和开阔射界，让此前积累的压力通过亲手击落直升机得到释放。",
+  "lockdown.inspiration.2.alt": "《半条命2：失落的海岸线》中玩家使用 RPG 对抗直升机",
+  "lockdown.inspiration.3.title": "用诺瓦监狱组织垂直动线",
+  "lockdown.inspiration.3.text": "建筑参考《半条命2》的诺瓦监狱：多层牢房、狭窄走廊、挑空中庭和金属连桥共同制造上下交错的视线。重复的监狱构件强化压迫感，也让敌人、出口和可绕行路径能够被提前看见。",
+  "lockdown.inspiration.3.alt": "《半条命2》诺瓦监狱的多层牢房、走廊与挑空空间",
+  "lockdown.hero.crumb": "单人 FPS · Source Engine",
+  "lockdown.hero.lede": "一场从封闭牢房延伸至露天监狱外院的逃亡：玩家在解除力场、突破防线的同时，持续遭到武装直升机搜索与追杀。",
+  "lockdown.info.1": "Half-Life 2 · Source Engine",
+  "lockdown.info.2": "职责：关卡设计师",
+  "lockdown.info.3": "单人 FPS",
+  "lockdown.info.4": "工具：Hammer Editor",
+  "lockdown.overview": "《封锁》是设置在《半条命2》“诺瓦矿场”章节中的补充单人关卡。戈登·弗里曼穿过仍由联合军控制的破败监狱，利用重力枪拔除电源插头、关闭力场，并通过牢房破口绕到炮塔和士兵后方。武装直升机从远处预示逐渐转为无法正面对抗的持续追杀；直到最终外院获得 RPG，玩家才击毁这个贯穿关卡的威胁，并驾驶侦察车逃离。",
+  "lockdown.pill.1": "直升机追猎",
+  "lockdown.pill.2": "力场解谜",
+  "lockdown.pill.3": "掩体冲刺",
+  "lockdown.pill.4": "威胁反转",
+  "lockdown.goal.1.title": "建立贯穿整关的追猎者",
+  "lockdown.goal.1.text": "让直升机从观察、追逃到终局反复出现，成为控制关卡节奏的核心威胁。",
+  "lockdown.goal.2.title": "让逃跑保持可读与可控",
+  "lockdown.goal.2.text": "用掩体间距和约 0.75 秒锁定延迟，为每次短距离冲刺留下明确判断窗口。",
+  "lockdown.goal.3.title": "用反馈标记危险方向",
+  "lockdown.goal.3.text": "以旋翼声、弹痕、碎玻璃和墙体破坏提示攻击来源，避免追逐只剩盲目受击。",
+  "lockdown.goal.4.title": "完成明确的力量反转",
+  "lockdown.goal.4.text": "前段禁止反击，终局在开阔外院交付 RPG，让玩家亲手终结持续整关的压力。",
+  "lockdown.flow.title": "遭遇与动线",
+  "lockdown.flow.text": "追猎弧线分为四步：先隔着观察窗看见直升机巡逻；随后在第一片暴露区域学习掩体冲刺；再经历直升机破坏墙面、从正前方持续压制，同时解除多道力场的高压逃生；最后进入缺少掩体的监狱外院，以 RPG 对抗直升机和地面增援。牢房搜刮、浴室补给与楼梯间过渡为高压段落提供必要的喘息。",
+  "lockdown.video.title": "《封锁》演示视频",
+  "lockdown.video.iframeTitle": "《封锁》关卡设计演示视频",
+  "lockdown.gallery.title": "Lockdown 项目截图",
+  "lockdown.gallery.1.alt": "监狱外院的直升机遭遇",
+  "lockdown.gallery.1.caption": "室外终局",
+  "lockdown.gallery.2.alt": "由木箱路障框定的牢房区入口",
+  "lockdown.gallery.2.caption": "牢房区入口",
+  "lockdown.gallery.3.alt": "包含多层防线的中央监狱大厅",
+  "lockdown.gallery.3.caption": "中央警戒大厅",
+  "lockdown.gallery.4.alt": "天窗下的监狱上层走道",
+  "lockdown.gallery.4.caption": "垂直视线",
+  "lockdown.gallery.5.alt": "连接破损楼梯间的受损办公室",
+  "lockdown.gallery.5.caption": "破损服务路线",
+  "lockdown.gallery.6.alt": "大型洗手间战斗空间",
+  "lockdown.gallery.6.caption": "洗手间战斗区",
+  "lockdown.gallery.7.alt": "坍塌通道旁的封锁门",
+  "lockdown.gallery.7.caption": "封锁门",
+  "lockdown.gallery.8.alt": "带有低矮通风路线的小型设备间",
+  "lockdown.gallery.8.caption": "替代路线提示",
+  "lockdown.gallery.9.alt": "在监狱中打开新路线的破墙",
+  "lockdown.gallery.9.caption": "墙体突破口",
+  "lockdown.gallery.10.alt": "黑暗房间尽头被灯光强调的环境叙事场景",
+  "lockdown.gallery.10.caption": "环境叙事节点",
+  "lockdown.gallery.11.alt": "被围栏包围的隔离拘留室",
+  "lockdown.gallery.11.caption": "隔离拘留区",
+  "lockdown.spatial.label": "关卡结构",
+  "lockdown.spatial.title": "从封闭牢房到暴露外院",
+  "lockdown.spatial.intro": "室内关卡以两层牢房、警戒室、淋浴间和楼梯间形成连续逃生路线；室外外院则移除大部分安全掩体，把此前的追逐压力转化为必须正面解决的最终战斗。",
+  "lockdown.spatial.interior.alt": "Hammer 编辑器中展示牢房通道、围栏、力场和室内遭遇的封锁关卡总览",
+  "lockdown.spatial.interior.caption": "室内 · 牢房路线、力场与掩体节奏",
+  "lockdown.spatial.exterior.alt": "Hammer 编辑器中展示监狱建筑、外院和直升机路径的封锁关卡室外总览",
+  "lockdown.spatial.exterior.caption": "室外 · 直升机巡逻、最终外院与撤离路线",
+  "lockdown.chopper.label": "核心演出",
+  "lockdown.chopper.title": "直升机破墙追杀",
+  "lockdown.chopper.text": "脚本化墙体破坏把远处的空中威胁突然推到玩家面前。直升机透过缺口持续扫射，碎屑、火花与旋翼声同步强化压迫；玩家无法停下反击，只能利用短暂锁定延迟穿越掩体、处理地面敌人。",
+  "lockdown.chopper.alt": "武装直升机破坏监狱墙体并透过缺口向玩家持续射击的动态演出",
+  "lockdown.chopper.caption": "破墙演出 · 从环境威胁升级为正面追杀",
+  "lockdown.process.title": "从 LDD 到 RTM",
+  "lockdown.process.intro": "《封锁》按照 LDD 中的里程碑推进，从力场教学、牢房绕后和直升机预示，逐步发展到两段不可反击的追逃与最终 RPG 决战。每个阶段都围绕引导、掩体距离、追猎压力、资源补给和脚本可靠性进行测试。",
+  "lockdown.process.1.label": "前期规划",
+  "lockdown.process.1.title": "关卡设计文档",
+  "lockdown.process.1.text": "LDD 将关卡拆分为连续的室内外区域，规划两层牢房、墙体破口、力场电源、补给节点、直升机观察与追杀段落、外院决战和侦察车撤离，并用技能进程控制难度升级。",
+  "lockdown.process.1.alt": "展示路线、遭遇、门、力场和里程碑的 Lockdown 关卡设计文档",
+  "lockdown.process.1.caption": "LDD · 路线、遭遇与里程碑规划",
+  "lockdown.process.2.label": "空间验证",
+  "lockdown.process.2.title": "白盒",
+  "lockdown.process.2.text": "白盒重点验证两层牢房的比例、绕后破口、楼梯垂直连接和室内外视线。直升机扫射区按照掩体间距与约0.75秒锁定窗口布置，保证冲刺紧张但仍可读。",
+  "lockdown.process.2.alt": "从上方观察的 Lockdown 早期白盒",
+  "lockdown.process.2.caption": "白盒 · 尺寸与关键路径验证",
+  "lockdown.process.3.label": "第一版可玩",
+  "lockdown.process.3.title": "初始玩法",
+  "lockdown.process.3.text": "门、力场、电源插头、触发器和敌人将布局连接成首个完整流程。试玩用于检查玩家能否理解重力枪解谜、发现牢房侧路，并在旋翼声出现后及时找到下一处安全掩体。",
+  "lockdown.process.3.alt": "包含早期监狱空间和外院脚本的 Lockdown 初始玩法版本",
+  "lockdown.process.3.caption": "初始玩法 · 第一版完整通关",
+  "lockdown.process.4.label": "系统完成",
+  "lockdown.process.4.title": "玩法完成",
+  "lockdown.process.4.text": "两段直升机追逃、破墙演出、联合军战斗、力场解谜、外院首领战和车辆撤离全部连通。浴室、楼梯间与 RPG 补给室被用作节奏缓冲，让压力稳定推向终局。",
+  "lockdown.process.4.alt": "展示连通监狱与外院的 Lockdown 玩法完成版本",
+  "lockdown.process.4.caption": "玩法完成 · 完整遭遇循环",
+  "lockdown.process.5.label": "视觉阶段",
+  "lockdown.process.5.title": "美术阶段",
+  "lockdown.process.5.text": "视觉阶段以衰败的公共监狱和联合军军事占领形成对比。锈蚀围栏、裸露混凝土、蓝色力场、破碎玻璃、墙体碎屑和旋翼音效既建立氛围，也承担路径与威胁反馈。",
+  "lockdown.process.5.alt": "加入建筑、材质、道具和灯光的 Lockdown 美术版本",
+  "lockdown.process.5.caption": "美术阶段 · 视觉、灯光与可读性",
+  "lockdown.process.6.label": "最终验证",
+  "lockdown.process.6.title": "RTM / 准备发布",
+  "lockdown.process.6.text": "RTM 阶段复查直升机路径、无敌状态切换、破墙触发、最终可击毁逻辑、力场脚本、碰撞与完整通关稳定性，并优化外院中直升机、地面部队和特效同时运行时的性能。",
+  "lockdown.process.6.alt": "展示完整监狱、外院和遭遇的 Lockdown RTM 版本",
+  "lockdown.process.6.caption": "RTM · 最终打磨与验证",
+  "footer.lockdown": "Lockdown · 单人 FPS",
+  "bridge.meta.title": "雷神之锤3：断桥｜胡子琢",
+  "bridge.meta.description": "胡子琢设计的 Quake III Arena 对称夺旗地图 Broken Bridge。",
+  "bridge.hero.crumb": "竞技多人 · Quake III Arena",
+  "bridge.hero.lede": "一张围绕断裂中央桥、多层路线、垂直控制和风险回报移动构建的对称夺旗竞技场。",
+  "bridge.hero.getMap": "获取地图",
+  "bridge.fact.role.label": "职责",
+  "bridge.fact.role.value": "关卡设计 / 玩法平衡 / 美学实现",
+  "bridge.fact.development.label": "开发",
+  "bridge.fact.development.value": "单人 / 4 周 / 约 120 小时",
+  "bridge.fact.flow.label": "流程",
+  "bridge.fact.flow.value": "标准夺旗 / 20 分钟",
+  "bridge.fact.tools.label": "工具",
+  "bridge.fact.tools.value": "Radiant",
+  "bridge.info.1": "Quake III Arena",
+  "bridge.info.2": "工具：GtkRadiant",
+  "bridge.info.3": "职责：关卡设计师",
+  "bridge.info.4": "模式：夺旗",
+  "bridge.overview": "《Broken Bridge》是一张为《雷神之锤 3》设计的 5v5 对称夺旗地图。敌我基地与中央竞技场均采用三线结构，支持正面推进、侧翼突破和快速回防；跳板连接上下层空间，让玩家能够通过高度变化调整进攻路线、抢占火力位置或拦截旗手。",
+  "bridge.pill.1": "夺旗动线",
+  "bridge.pill.2": "路线选择",
+  "bridge.pill.3": "资源控制",
+  "bridge.pill.4": "垂直战斗",
+  "bridge.keyVisual.alt": "Broken Bridge 关卡俯视主视觉，展示红蓝基地、中央竞技场与多层路线",
+  "bridge.keyVisual.caption": "Broken Bridge 主视觉",
+  "bridge.goals.placeholder.label": "内容占位",
+  "bridge.goals.placeholder.text": "设计目标将在下一轮打磨中补充。",
+  "bridge.goals.1.title": "建立贯穿全图的三线对抗",
+  "bridge.goals.1.text": "敌我基地与中央竞技场均采用三线结构，为进攻、绕后和回防提供不同路线，避免战斗长期集中在单一通道。",
+  "bridge.goals.2.title": "利用跳板构建立体攻防",
+  "bridge.goals.2.text": "通过跳板连接上下层空间，让玩家能够快速改变进攻高度、抢占高点或拦截旗手，使垂直移动成为攻防决策的一部分。",
+  "bridge.goals.3.title": "保持清晰的夺旗节奏",
+  "bridge.goals.3.text": "控制基地出口、旗帜往返距离和中场交汇位置，让进攻方拥有突破机会，同时为防守方保留追击与拦截窗口。",
+  "bridge.goals.4.title": "通过资源布置引导交战",
+  "bridge.goals.4.text": "将武器、护甲和强化道具放置在具有争夺价值的位置，推动玩家离开固定防守点，并围绕关键区域进行轮转和交战。",
+  "bridge.video.title": "Broken Bridge 关卡解说",
+  "bridge.gallery.label": "项目画廊",
+  "bridge.gallery.hint": "点击任意图片放大",
+  "bridge.ldd.label": "关卡设计文档",
+  "bridge.ldd.title": "规划与布局迭代",
+  "bridge.inspiration.title": "灵感来源",
+  "bridge.inspiration.placeholder.label": "内容占位",
+  "bridge.inspiration.placeholder.text": "灵感来源将在下一轮补充。",
+  "bridge.inspiration.yamantau.title": "亚曼套山｜临崖边缘路线",
+  "bridge.inspiration.yamantau.text": "断桥元素参考了《使命召唤》亚曼套山贴近悬崖展开的边缘路线。我将这种暴露但快速的通行方式转化为中场捷径，让玩家以更高风险换取更短的推进距离。",
+  "bridge.inspiration.yamantau.alt": "使命召唤亚曼套山的临崖建筑与边缘路线",
+  "bridge.inspiration.cf.title": "生化酒店｜喷泉立体交火",
+  "bridge.inspiration.cf.text": "生化酒店喷泉区域以中心物体组织环形走位，并通过跳跃连接不同高度。它启发我让中场地标同时承担路线分流、掩体与垂直交战功能。",
+  "bridge.inspiration.cf.alt": "穿越火线生化酒店的喷泉与多层跳跃结构",
+  "bridge.inspiration.hyper.title": "超猎都市｜空中射击节奏",
+  "bridge.inspiration.hyper.text": "我希望跳板带来类似《超猎都市》核心区的连续动作：起跳、浮空、观察与射击。玩家在空中调整落点，同时快速判断高低层目标。",
+  "bridge.inspiration.hyper.alt": "超猎都市中的高空浮空射击体验",
+  "bridge.ldd.hint": "点击大图即可放大",
+  "bridge.ldd.initial.alt": "Broken Bridge 初版关卡设计文档",
+  "bridge.ldd.initial.caption": "初版 LDD · 第一版空间方案",
+  "bridge.ldd.initial.text": "初版文档确定了5v5夺旗的镜像基地、三线结构、中央断桥、岩浆风险区、跳台与多层垂直关系，并规划了玩家熟悉地图后可能形成的记忆路线。",
+  "bridge.ldd.initial.button": "打开初版 PDF",
+  "bridge.ldd.updated.alt": "Broken Bridge 更新版关卡设计文档",
+  "bridge.ldd.updated.caption": "更新版 LDD · 优化路线与危险区",
+  "bridge.ldd.updated.text": "修订版 LDD 完成于正式搭建之前。我根据教授反馈重新梳理三线结构、中央断桥、岩浆危险区、垂直连接与资源规划，作为后续白盒搭建和测试的设计基准。",
+  "bridge.ldd.updated.button": "打开更新版 PDF",
+  "bridge.gallery.title": "Broken Bridge 项目截图",
+  "bridge.gallery.1.alt": "从蓝方基地望向红方基地的长视线",
+  "bridge.gallery.1.caption": "跨地图视线",
+  "bridge.gallery.2.alt": "通往敌方基地的狭窄路线",
+  "bridge.gallery.2.caption": "基地接近路线",
+  "bridge.gallery.3.alt": "蓝方区域附近的分叉楼梯",
+  "bridge.gallery.3.caption": "分层路线",
+  "bridge.gallery.4.alt": "由中央墙体分隔的镜像低层路线",
+  "bridge.gallery.4.caption": "镜像低层路线",
+  "bridge.gallery.5.alt": "包含跳台和高处资源的室内战斗房间",
+  "bridge.gallery.5.caption": "跳台房间",
+  "bridge.gallery.6.alt": "被岩浆包围的中央高层结构",
+  "bridge.gallery.6.caption": "中央目标空间",
+  "bridge.gallery.7.alt": "夺旗竞技场全景",
+  "bridge.gallery.7.caption": "竞技场总览",
+  "bridge.gallery.8.alt": "通过资源序列引导的中央长廊",
+  "bridge.gallery.8.caption": "资源引导路线",
+  "bridge.gallery.9.alt": "从正面观察对称中场",
+  "bridge.gallery.9.caption": "中场对称结构",
+  "bridge.gallery.10.alt": "环绕岩浆和结构支撑的低层路线",
+  "bridge.gallery.10.caption": "低层风险路线",
+  "bridge.gallery.11.alt": "展示镜像竞技场布局的俯视图",
+  "bridge.gallery.11.caption": "俯视布局",
+  "bridge.gallery.12.alt": "防守路线附近的武器和生命值配置",
+  "bridge.gallery.12.caption": "防守资源",
+  "bridge.gallery.13.alt": "蓝方旗帜房间与跳台",
+  "bridge.gallery.13.caption": "蓝方旗帜房",
+  "bridge.gallery.14.alt": "包含岩浆危险和穿越平台的低层中场",
+  "bridge.gallery.14.caption": "岩浆侧路线",
+  "bridge.process.label": "开发迭代",
+  "bridge.process.title": "从关卡设计文档到最终竞技场",
+  "bridge.process.intro": "开发始终以修订版 LDD 和教授的指导为参考：先验证三线、断桥、岩浆与垂直空间，再通过白盒联机试玩检验连通性、移动速度、夺旗往返和资源经济。每次结构改动都服务于更流畅、更平衡的战斗体验。",
+  "bridge.process.1.label": "白盒阶段",
+  "bridge.process.1.title": "按照 LDD 搭建第一版可玩白盒",
+  "bridge.process.1.text": "白盒严格依照修订版 LDD 搭建，先将双方基地、三线结构、中央断桥、岩浆区域和垂直通道完整落地，再通过联机试玩检验空间是否真正支持夺旗对抗。",
+  "bridge.process.1.alt": "Radiant 中展示断桥地图初期三线布局与镜像基地的白盒总览",
+  "bridge.process.1.caption": "引擎内白盒展示",
+  "bridge.process.1.layout.label": "初始空间方案",
+  "bridge.process.1.layout.title": "近中场旗点与竞技场式基地",
+  "bridge.process.1.layout.text": "双方旗帜均布置在靠近中场的位置，仅隔一面墙；基地则采用简化的玛雅神庙竞技场结构，以层叠平台和开放中庭组织三线攻防。",
+  "bridge.process.1.arena.alt": "Broken Bridge 白盒阶段的中央竞技场、岩浆区与层叠平台",
+  "bridge.process.1.arena.caption": "白盒实机 · 中央竞技场与垂直结构",
+  "bridge.process.1.issues.label": "白盒复盘",
+  "bridge.process.1.issues.title": "首轮试玩暴露的关键问题",
+  "bridge.process.1.issues.1": "旗帜过于容易获取，玩家无需深入敌方基地便可完成夺旗，导致基地内部出现大量无效空间。",
+  "bridge.process.1.issues.2": "断桥与地面的落差未按玩家移动参数测算，跳落路线容易造成非预期摔死。",
+  "bridge.process.1.issues.3": "跳板只承担位移功能，缺少清晰的视线、落点和路线引导，垂直移动难以形成有效决策。",
+  "bridge.process.1.base.alt": "Broken Bridge 白盒阶段靠近中场的旗点与基地内部空间",
+  "bridge.process.1.base.caption": "白盒实机 · 旗点位置与基地内部",
+  "bridge.process.2.label": "初版玩法",
+  "bridge.process.2.title": "根据白盒反馈重构攻防空间",
+  "bridge.process.2.text": "根据白盒测试暴露的问题与教授建议，我重新组织基地、过渡区和核心区：拉开夺旗纵深，校正垂直移动，并为主要交火路线补充掩体与空间引导。",
+  "bridge.process.2.alt": "Radiant 中展示断桥地图初期可玩版本和完整俯视布局",
+  "bridge.process.2.caption": "Radiant 内初版玩法总览",
+  "bridge.process.2.base.label": "基地重构",
+  "bridge.process.2.base.title": "将旗点移至地图末端",
+  "bridge.process.2.base.text": "双方基地被彻底移至地图两端，增加进攻纵深。旗帜参考官方地图布置在高处，必须借助跳板抵达，使夺旗过程包含明确的进入、起跳和撤离风险。",
+  "bridge.process.2.base.alt": "初版玩法中位于地图末端、通过跳板抵达高处旗点的蓝方基地",
+  "bridge.process.2.base.caption": "基地重构 · 末端旗点与跳板入口",
+  "bridge.process.2.transition.label": "过渡区域",
+  "bridge.process.2.transition.title": "用占位结构验证战斗尺度",
+  "bridge.process.2.transition.text": "基地与核心区之间新增过渡战斗区域。此时布局尚未定型，我先用台阶和基础体块占位，测试通道宽度、换层节奏与进入中场前的交火距离。",
+  "bridge.process.2.transition.alt": "初版玩法中以台阶和基础体块搭建的基地至核心区过渡区域",
+  "bridge.process.2.transition.caption": "过渡区域 · 台阶占位与尺度验证",
+  "bridge.process.2.core.label": "核心区调整",
+  "bridge.process.2.core.title": "用墙体控制横向视线",
+  "bridge.process.2.core.text": "十字过道增加墙体遮挡，避免横向穿越的玩家暴露在整条视线中。核心区两侧的小屋同步调整，为屋檐之间的中距离对射预留位置。",
+  "bridge.process.2.core.alt": "增加视线遮挡与两侧小屋屋檐交火位置的初版核心区",
+  "bridge.process.2.core.caption": "核心区调整 · 横向掩体与屋檐交火",
+  "bridge.process.2.symmetry.label": "对称性复核",
+  "bridge.process.2.symmetry.title": "统一跳板、入口与中轴关系",
+  "bridge.process.2.symmetry.text": "从正面复核两侧入口、跳板和中轴通道的对称关系，确保双方拥有等价的进场路线，并为后续联机测试建立清晰的比较基准。",
+  "bridge.process.2.symmetry.alt": "初版核心区两侧入口、跳板和中轴通道的正面对称视图",
+  "bridge.process.2.symmetry.caption": "核心区复核 · 对称入口、跳板与中轴",
+  "bridge.process.3.label": "玩法完成",
+  "bridge.process.3.title": "完成核心地标与基地攻防结构",
+  "bridge.process.3.text": "初版验证主要路线后，GC 阶段开始锁定核心区辨识度与双方基地结构。建筑轮廓和通道数量都直接服务于导航、交火与夺旗决策。",
+  "bridge.process.3.alt": "Radiant 中展示玩法完成阶段的断桥地图与资源分布",
+  "bridge.process.3.caption": "Gameplay Complete · 完整布局与资源分布",
+  "bridge.process.3.landmark.label": "核心地标",
+  "bridge.process.3.landmark.title": "用尖顶与支撑柱强化断桥轮廓",
+  "bridge.process.3.landmark.text": "核心断桥在初版中缺少鲜明的远景轮廓，玩家难以快速判断自己与中场的相对位置。我为桥体增加尖顶屋面与高耸支撑柱，使其从基地入口和侧向路线都能被识别，同时利用柱体切割长视线并组织桥下交火。",
+  "bridge.process.3.landmark.1.alt": "从基地拱门望向带有尖顶屋面和支撑柱的核心断桥",
+  "bridge.process.3.landmark.1.caption": "入口视角 · 尖顶形成明确的中场目标",
+  "bridge.process.3.landmark.2.alt": "核心区内由尖顶与高耸支撑柱构成的断桥地标",
+  "bridge.process.3.landmark.2.caption": "核心区视角 · 支撑柱强化轮廓并切割视线",
+  "bridge.process.3.base.label": "基地结构",
+  "bridge.process.3.base.title": "以双竞技场构成基地纵深",
+  "bridge.process.3.base.text": "双方基地由两个小型竞技场前后拼接：外侧区域承担接敌与资源争夺，内侧区域围绕旗点组织防守。两者之间增加多条中央通道，进攻方既可从侧翼渗透、规避正面火力，也可以沿主轴快速突进；防守方则需要在多个入口之间判断和轮转。",
+  "bridge.process.3.base.alt": "由上下层路线和多条中央通道连接的双竞技场基地结构",
+  "bridge.process.3.base.caption": "基地结构 · 双竞技场与多路线攻防选择",
+  "bridge.process.4.label": "美术整合",
+  "bridge.process.4.title": "统一材质、建筑与装饰 Mesh",
+  "bridge.process.4.text": "玩法结构锁定后，美学阶段不再改动已验证的主要动线，而是集中处理材质交界、建筑层次和装饰 Mesh。每项视觉调整都以保持碰撞稳定、路线清晰和阵营识别为前提。",
+  "bridge.process.4.alt": "Radiant 中展示断桥地图美术整合阶段的建筑与材质",
+  "bridge.process.4.caption": "Radiant 内美学整合总览",
+  "bridge.process.4.material.label": "材质层级",
+  "bridge.process.4.material.title": "区分地面、墙体与可行走边界",
+  "bridge.process.4.material.text": "我用不同尺度与明度的石材区分地面、墙体、台阶和高层平台，并重新处理彼此接触处的材质关系。玩家不需要依赖额外标记，也能快速判断可行走区域、落差和通道入口。",
+  "bridge.process.4.material.alt": "完成材质分层后的基地内部、台阶与多层战斗空间",
+  "bridge.process.4.material.caption": "基地内部 · 材质层级与可行走边界",
+  "bridge.process.4.silhouette.label": "外部轮廓",
+  "bridge.process.4.silhouette.title": "让建筑外形承担方位识别",
+  "bridge.process.4.silhouette.text": "基地外部增加城墙垛口、阵营旗帜和岩石 Mesh，在不遮挡主通道的前提下打破方盒轮廓。远处的色彩与体块差异帮助玩家识别阵营方向，并快速确认返回旗点的路线。",
+  "bridge.process.4.silhouette.alt": "加入城墙垛口、阵营旗帜和岩石轮廓后的红方基地外部",
+  "bridge.process.4.silhouette.caption": "基地外部 · 阵营色彩与轮廓识别",
+  "bridge.process.4.mesh.label": "Mesh 整合",
+  "bridge.process.4.mesh.title": "让装饰结构服从空间与碰撞",
+  "bridge.process.4.mesh.text": "旗点区域以成组立柱、饰带和台阶 Mesh 强化仪式感，同时校正模型尺度、接触位置和通行净空。装饰集中在不会干扰移动的位置，使基地更完整，但不为高速夺旗增加意外碰撞。",
+  "bridge.process.4.mesh.alt": "以立柱、饰带和台阶 Mesh 完成视觉整合的蓝方旗点",
+  "bridge.process.4.mesh.caption": "旗点空间 · Mesh 尺度、接触与通行净空",
+  "bridge.process.5.label": "优化平衡",
+  "bridge.process.5.title": "在既有动线上完成结构细化",
+  "bridge.process.5.text": "美学整合后，我在不改变已验证路线功能的前提下继续修正建筑尺度与细部：将抽象斜坡替换为可读台阶，补充断桥承重结构，并细化两侧弹跳屋及其照明。",
+  "bridge.process.5.alt": "Radiant 中展示断桥地图优化阶段的路线、资源与中心区域",
+  "bridge.process.5.caption": "Radiant 内优化阶段总览",
+  "bridge.process.5.stairs.label": "移动结构",
+  "bridge.process.5.stairs.title": "将临时斜坡替换为真实台阶",
+  "bridge.process.5.stairs.text": "原有斜坡更像白盒阶段遗留的临时体块。我在保持原有爬升方向和高差关系的基础上将其改造成石质台阶，使上下层入口更容易辨认，也让基地内部的建筑语言更加统一。",
+  "bridge.process.5.stairs.alt": "将原有斜坡替换为石质台阶后的基地多层通道",
+  "bridge.process.5.stairs.caption": "基地通道 · 从临时斜坡到真实台阶",
+  "bridge.process.5.supports.label": "桥体细化",
+  "bridge.process.5.supports.title": "补足断桥的承重结构",
+  "bridge.process.5.supports.text": "断桥下方增加立柱、梁架与平台边缘细节，使桥体看起来由明确的结构系统支撑，而不是悬浮在核心区上方。新增构件也提供了更清晰的尺度参照，强化桥下空间的纵深感。",
+  "bridge.process.5.supports.alt": "增加立柱、梁架和平台边缘细节后的断桥下方空间",
+  "bridge.process.5.supports.caption": "断桥细化 · 立柱、梁架与尺度参照",
+  "bridge.process.5.temple.label": "侧翼节点",
+  "bridge.process.5.temple.title": "把弹跳屋塑造成四向连通的寺庙",
+  "bridge.process.5.temple.text": "两侧弹跳屋增加屋顶、柱廊、开口与分层平台，使其更像一对小型寺庙，同时保留多方向进出和弹跳换层的功能。路灯布置在入口与墙边，以局部光源提示路径和空间边界，并为侧翼区域补充环境细节。",
+  "bridge.process.5.temple.1.alt": "加入多方向入口、分层结构与路灯照明的侧翼弹跳屋",
+  "bridge.process.5.temple.1.caption": "侧翼视角 · 多方向入口与路灯补光",
+  "bridge.process.5.temple.2.alt": "具有屋顶、柱廊和中央弹跳板的小型寺庙式弹跳屋",
+  "bridge.process.5.temple.2.caption": "正面视角 · 寺庙轮廓与垂直通行核心",
+  "bridge.process.6.label": "发布版本",
+  "bridge.process.6.title": "完成发布前的结构、碰撞与地标收尾",
+  "bridge.process.6.text": "按照教授的反馈，发布前的最后一轮集中补足建筑真实细节，同时处理高速移动中的细小碰撞，并用更明确的哥特装饰与基地地标完成视觉收尾。",
+  "bridge.process.6.alt": "Radiant 中展示断桥地图准备发布版本和最终俯视布局",
+  "bridge.process.6.caption": "Radiant 内准备发布版本总览",
+  "bridge.process.6.structure.label": "结构可信度",
+  "bridge.process.6.structure.title": "让桥体与弹跳装置拥有合理支撑",
+  "bridge.process.6.structure.text": "桥梁下方补充连续桁架与立柱，弹跳板则被安置在明确的架空框架中。这些改动不改变原有路线功能，但使悬挑桥体和垂直移动装置从不同观察角度都具备清晰的承重逻辑。",
+  "bridge.process.6.structure.1.alt": "发布版本中增加连续桁架与立柱的断桥下方结构",
+  "bridge.process.6.structure.1.caption": "桥下结构 · 连续桁架与承重立柱",
+  "bridge.process.6.structure.2.alt": "由架空框架支撑并加入石像鬼装饰的寺庙弹跳板",
+  "bridge.process.6.structure.2.caption": "弹跳装置 · 架空支撑与寺庙屋顶细节",
+  "bridge.process.6.collision.label": "移动收尾",
+  "bridge.process.6.collision.title": "用滑移碰撞保持高速移动连续",
+  "bridge.process.6.collision.text": "路线边缘体积较小、造型复杂的物件采用简化的斜面碰撞体。玩家擦碰时会被顺势导开，而不是卡在模型尖角或细小缝隙中，从而在保留环境细节的同时维持连续的移动节奏。",
+  "bridge.process.6.collision.alt": "完成装饰与碰撞收尾后的基地内部通行区域",
+  "bridge.process.6.collision.caption": "通行区域 · 细小装饰与滑移碰撞处理",
+  "bridge.process.6.landmark.label": "最终地标",
+  "bridge.process.6.landmark.title": "用石像鬼与 Doomguy 头盔强化记忆",
+  "bridge.process.6.landmark.text": "两侧寺庙再次进行装潢，并在屋顶加入哥特式石像鬼；双方城堡基地顶部则放置 Doomguy 头盔。石像鬼统一了废墟气质和屋顶轮廓，巨型头盔则在远距离形成醒目的基地终点，帮助玩家快速确认阵营方向。",
+  "bridge.process.6.landmark.alt": "蓝方城堡基地顶部的 Doomguy 头盔与两侧哥特式石像鬼",
+  "bridge.process.6.landmark.caption": "基地地标 · Doomguy 头盔与哥特式石像鬼",
+  "footer.bridge": "Broken Bridge · Quake III 夺旗"
+  ,"resumeV23.meta.title": "简历｜胡子琢"
+  ,"resumeV23.meta.description": "胡子琢的关卡设计简历，涵盖专业经历、个人与团队项目、设计技能及教育背景。"
+  ,"resumeV23.hero.crumb": "个人简历"
+  ,"resumeV23.hero.title": "经历、项目与技能"
+  ,"resumeV23.hero.lede": "专注 FPS 空间、多人动线、战斗节奏和快速白盒迭代的关卡设计师。"
+  ,"resumeV23.download": "下载中文简历（PDF）↓"
+  ,"resumeV23.contact.title": "联系方式"
+  ,"resumeV23.contact.location": "中国浙江金华"
+  ,"resumeV23.skills.title": "关卡设计"
+  ,"resumeV23.skills.fps": "FPS / 多人竞技地图设计"
+  ,"resumeV23.skills.documents": "关卡草图与设计文档制作"
+  ,"resumeV23.skills.blockout": "白盒搭建、快速迭代与复盘分析"
+  ,"resumeV23.skills.flow": "玩家流程、空间可读性与视觉引导"
+  ,"resumeV23.skills.encounters": "战斗遭遇、资源分布与节奏设计"
+  ,"resumeV23.skills.routes": "三线结构、路线选择与垂直空间设计"
+  ,"resumeV23.skills.narrative": "环境叙事与空间氛围营造"
+  ,"resumeV23.tools.title": "引擎与工具"
+  ,"resumeV23.tools.engines": "Unreal Engine 5、Unity"
+  ,"resumeV23.tools.source": "Hammer++ / Source Engine"
+  ,"resumeV23.tools.radiant": "Call of Duty、Quake III / GtkRadiant"
+  ,"resumeV23.tools.production": "Perforce / Jira"
+  ,"resumeV23.tools.design": "Miro、Illustrator、Canva、Figma"
+  ,"resumeV23.tools.art": "3ds Max、Photoshop"
+  ,"resumeV23.tools.video": "Premiere Pro、Microsoft Clipchamp"
+  ,"resumeV23.tools.office": "PowerPoint、Excel"
+  ,"resumeV23.collaboration.title": "协作能力"
+  ,"resumeV23.collaboration.alignment": "跨部门沟通与需求对齐"
+  ,"resumeV23.collaboration.iteration": "根据玩家反馈与测试数据迭代"
+  ,"resumeV23.collaboration.bilingual": "中英文工作沟通"
+  ,"resumeV23.collaboration.references": "基于跨品类游戏经验进行设计对标与方案讨论"
+  ,"resumeV23.profile.title": "自我介绍"
+  ,"resumeV23.profile.text": "专注 FPS 空间、多人动线、战斗节奏和快速白盒迭代的关卡设计师。目前在 SMU Guildhall 学习关卡设计，并曾在腾讯北极光搜打撤项目《灰境行者》中积累专业 FPS 战斗设计经验。熟悉 Unreal Engine、Unity、Hammer++、Radiant、Creation Kit 及 Perforce 协同工作流程。"
+  ,"resumeV23.work.title": "工作经历"
+  ,"resumeV23.work.tencent.company": "中软国际 / 腾讯北极光工作室"
+  ,"resumeV23.work.tencent.role": "《灰境行者》— 初级战斗策划（合同工）"
+  ,"resumeV23.work.tencent.date": "2024.08 - 2025.06"
+  ,"resumeV23.work.tencent.1": "配置武器数据、枪械改装系统、配件数据库、弹药行为与投掷物，并测试换弹动画。"
+  ,"resumeV23.work.tencent.2": "在 Unreal Engine 5 中导入并配置弹匣、配件等武器相关资产。"
+  ,"resumeV23.work.tencent.3": "参与版本测试、战斗反馈、缺陷记录以及 PvP / PvE 射击玩法讨论。"
+  ,"resumeV23.projects.title": "个人项目"
+  ,"resumeV23.projects.ravenholm.title": "半条命2：莱温霍姆之屋"
+  ,"resumeV23.projects.ravenholm.type": "单人射击解谜 + 微恐"
+  ,"resumeV23.projects.ravenholm.date": "2025.10 - 2025.12"
+  ,"resumeV23.projects.ravenholm.1": "围绕重力枪构建物理战斗与解谜体验，将环境道具、爆炸物和机关陷阱整合进遭遇，提供多种解法。"
+  ,"resumeV23.projects.ravenholm.2": "通过空间复用、视线控制、敌人揭示和灯光引导塑造微恐节奏，并根据试玩反馈调整资源、路线与遭遇强度。"
+  ,"resumeV23.projects.starfield.title": "星空：残存之物"
+  ,"resumeV23.projects.starfield.type": "Creation Kit · 单人叙事 FPS 任务关卡"
+  ,"resumeV23.projects.starfield.date": "2026.02 - 2026.05"
+  ,"resumeV23.projects.starfield.1": "围绕克隆移植阴谋构建探索、战斗与环境叙事流程，通过主环路、侧路和高低差塑造沉浸式世界。"
+  ,"resumeV23.projects.starfield.2": "编写分支对话，并在 Creation Kit 中实现任务逻辑与条件触发，支持说服失败转为敌对及不同选择导向多种结局。"
+  ,"resumeV23.projects.bridge.title": "雷神之锤3：断桥"
+  ,"resumeV23.projects.bridge.type": "5v5 多人竞技场夺旗地图"
+  ,"resumeV23.projects.bridge.date": "2026.04 - 2026.05"
+  ,"resumeV23.projects.bridge.1": "围绕夺旗模式设计三线结构，结合主路线、侧翼路线与高低差捷径，支持正面交战、绕后偷旗和回防。"
+  ,"resumeV23.projects.bridge.2": "通过多轮 Speed Map 快速迭代，从白盒验证路线长度、视线关系、跳跃平台与垂直空间，再完善为最终地图。"
+  ,"resumeV23.projects.lockdown.title": "半条命2：封锁"
+  ,"resumeV23.projects.lockdown.type": "单人 FPS · 监狱突围关卡"
+  ,"resumeV23.projects.lockdown.date": "2026.06 - 2026.07"
+  ,"resumeV23.projects.lockdown.1": "围绕两层监狱、服务空间与室外院区组织突围流程，利用门禁、力场、破墙与垂直连接持续改变玩家路线。"
+  ,"resumeV23.projects.lockdown.2": "通过多阶段白盒与试玩迭代敌人压力、资源、掩体和节奏，并将直升机追击推进为最终战斗高潮。"
+  ,"resumeV23.team.title": "团队项目"
+  ,"resumeV23.team.neko.title": "Neko Moto"
+  ,"resumeV23.team.neko.type": "Unity · 2D 动作平台团队项目"
+  ,"resumeV23.team.neko.date": "2025.09 - 2025.12"
+  ,"resumeV23.team.neko.1": "参与前期头脑风暴、概念草图和关卡白盒，围绕移动能力、跳跃节奏与战斗空间验证核心玩法。"
+  ,"resumeV23.team.neko.2": "与设计、美术和程序成员协作，根据试玩反馈迭代平台间距、敌人配置、视觉引导和关卡美术落地。"
+  ,"resumeV23.team.hamster.title": "Hamsterballin'"
+  ,"resumeV23.team.hamster.type": "UE5 · 类马里奥赛车本地多人竞速游戏"
+  ,"resumeV23.team.hamster.date": "2026.02 - 2026.05"
+  ,"resumeV23.team.hamster.1": "在 42 人跨职能团队中担任关卡设计师，负责内部齿轮赛道的设计与落地，并与关卡美术、程序及系统设计成员协作完成玩法和视觉整合。"
+  ,"resumeV23.team.hamster.2": "使用蓝图制作早期可拾取道具原型，通过 P4V 与 Jira 管理版本和反馈，并结合多轮试玩数据迭代路线、障碍物、道具配置及赛道可读性。"
+  ,"resumeV23.team.hamster.steam": "在 Steam 查看《仓鼠滚动球》↗"
+  ,"resumeV23.education.title": "教育背景"
+  ,"resumeV23.education.master.degree": "互动技术硕士｜数字游戏开发：关卡设计方向"
+  ,"resumeV23.education.master.school": "南卫理公会大学｜Guildhall 研究生院"
+  ,"resumeV23.education.master.date": "2025.08 - 2027.06"
+  ,"resumeV23.education.expected": "预计毕业"
+  ,"resumeV23.education.bachelor.degree": "数字媒体技术专业学士"
+  ,"resumeV23.education.bachelor.school": "福建师范大学｜海外教育学院"
+  ,"resumeV23.education.bachelor.date": "2020.08 - 2024.06"
+  ,"project.starfield.title": "星空：残存之物"
+  ,"home.work.engine.creationKit": "Creation Kit"
+  ,"home.work.starfield.imageAlt": "Starfield 标志居中覆盖在 What Remains 外部研究设施画面上"
+  ,"starfield.meta.title": "星空：残存之物｜胡子琢关卡设计"
+  ,"starfield.meta.description": "胡子琢制作的《星空》单人自制任务，展示垂直战斗、环形动线、地标引导、环境叙事与具有道德冲突的最终选择。"
+  ,"starfield.fact.role": "关卡设计 / 任务设计"
+  ,"starfield.fact.development": "单人 / 15 周 / 350 小时"
+  ,"starfield.fact.gameType": "RPG / 科幻 / 任务驱动"
+  ,"starfield.fact.tools": "Starfield Creation Kit"
+  ,"starfield.hero.crumb": "个人项目 · Starfield · Creation Kit"
+  ,"starfield.hero.lede": "一个将战斗、探索、环境叙事与剧情选择结合在一起的独立任务，玩家将在新生峰的隐秘空间中逐步发现真相。"
+  ,"starfield.info.1": "引擎 / 工具：Starfield Creation Kit"
+  ,"starfield.info.2": "职责：关卡设计 · 任务设计"
+  ,"starfield.info.3": "形式：单人独立任务 · 建议等级 9–13"
+  ,"starfield.info.4": "开发时长：350+ 小时"
+  ,"starfield.overview.1": "《残存之物》始于一项前往托勒曼2号星球的调查任务：新生峰移植研究所附近出现患者失踪与异常活动。设施外围聚集着等待器官移植的重症患者、戒备森严的入口，以及寻找失踪亲人的平民。"
+  ,"starfield.overview.2": "随着玩家深入设施，将发现研究所利用克隆技术进行器官移植的真相及其代价。外部聚落、问诊区、地下维护区、实验室、安保区与中央核心相互连接，以战斗、探索、环境线索和对话共同推进，最终由玩家决定患者与拥有自我意识的克隆人的命运。"
+  ,"starfield.pill.1": "垂直战斗"
+  ,"starfield.pill.2": "环形动线"
+  ,"starfield.pill.3": "环境叙事"
+  ,"starfield.pill.4": "剧情抉择"
+  ,"starfield.media.title": "任务演示与项目画廊"
+  ,"starfield.video.iframeTitle": "《星空：残存之物》任务流程演示"
+  ,"starfield.gallery.1.alt": "玩家从外部聚落接近新生峰"
+  ,"starfield.gallery.1.caption": "停机坪 · 外部抵达"
+  ,"starfield.gallery.2.alt": "玩家在多层研究大厅中交战"
+  ,"starfield.gallery.2.caption": "中央大厅 · 多层战斗"
+  ,"starfield.gallery.3.alt": "玩家在临床安保区与敌人交战"
+  ,"starfield.gallery.3.caption": "安保区 · 中距离遭遇"
+  ,"starfield.gallery.4.alt": "使用明显色彩分区的控制室"
+  ,"starfield.gallery.4.caption": "控制室 · 视觉分区"
+  ,"starfield.gallery.5.alt": "设施战斗中的爆炸节奏点"
+  ,"starfield.gallery.5.caption": "设施战斗 · 爆炸节奏点"
+  ,"starfield.gallery.6.alt": "包含环形结构、平台与掩体的中央大厅"
+  ,"starfield.gallery.6.caption": "中央大厅 · 环形动线"
+  ,"starfield.gallery.7.alt": "玩家进入玻璃手术室"
+  ,"starfield.gallery.7.caption": "手术室 · 剧情揭示"
+  ,"starfield.gallery.8.alt": "玩家与拥有自我意识的克隆人进行最终对话选择"
+  ,"starfield.gallery.8.caption": "最终选择 · 道德后果"
+  ,"starfield.gallery.9.alt": "标注敌人、掩体与推进路线的外部战斗分析图"
+  ,"starfield.gallery.9.caption": "外部遭遇 · 高地压制"
+  ,"starfield.gallery.10.alt": "标注炮塔与守卫威胁优先级的室内战斗分析图"
+  ,"starfield.gallery.10.caption": "室内遭遇 · 威胁优先级"
+  ,"starfield.gallery.11.alt": "展示设施内部环形玩家动线的俯视分析图"
+  ,"starfield.gallery.11.caption": "环形动线 · 路线分析"
+  ,"starfield.gallery.12.alt": "标注绿色中央地标与视线关系的分析图"
+  ,"starfield.gallery.12.caption": "中央地标 · 视觉引导"
+  ,"starfield.gallery.13.alt": "透过玻璃提前看到后续回访空间"
+  ,"starfield.gallery.13.caption": "空间回访 · 视觉预示"
+  ,"starfield.spatial.label": "关卡结构"
+  ,"starfield.spatial.title": "从外部兴趣点到内部关卡"
+  ,"starfield.spatial.intro": "外部兴趣点负责建立任务目的地、设施轮廓与抵达节奏；进入建筑后，内部关卡以中央大厅为核心，将问诊区、维护区、实验室与安保区组织成可识别、可回访的完整空间。"
+  ,"starfield.spatial.exterior.alt": "新生峰外部兴趣点与设施建筑的俯视总览"
+  ,"starfield.spatial.exterior.caption": "外部兴趣点 · 抵达路线与设施轮廓"
+  ,"starfield.spatial.interior.alt": "新生峰研究设施内部关卡的俯视总览"
+  ,"starfield.spatial.interior.caption": "内部关卡 · 功能分区与环形连接"
+  ,"starfield.design.title": "《残存之物》的设计方法"
+  ,"starfield.design.intro": "关卡围绕一组相互连接的战斗、探索与叙事空间展开。每项设计目标都通过玩家移动、视线控制、遭遇压力以及对关键空间的重复展示进行验证。"
+  ,"starfield.design.lead.alt": "标注新生峰外部主要建筑、雕像与飞船地标的场景分析图"
+  ,"starfield.design.lead.caption": "外部地标链 · 建筑高度、轮廓差异与视线共同指向任务核心"
+  ,"starfield.design.1.title": "高差驱动的战斗构图"
+  ,"starfield.design.1.text": "敌人通常从高处建立优势，而玩家由更暴露的低处进入。分层掩体与楼梯形成相对安全的推进路线，让玩家从被压制开始，逐步夺回高地与空间控制权。"
+  ,"starfield.design.1.alt": "标注高地敌人与安全推进路线的外部遭遇"
+  ,"starfield.design.1.caption": "外部广场 · 逐步夺回高地"
+  ,"starfield.design.2.title": "威胁优先级与环形动线"
+  ,"starfield.design.2.text": "室内遭遇将近距离持续压制的炮塔，与远处拥有高地和掩体优势的守卫组合起来。多条路线与观察窗让玩家可以换位、决定优先处理哪种威胁，并从新的角度回到熟悉空间。"
+  ,"starfield.design.2a.alt": "标注炮塔与守卫位置的室内战斗空间"
+  ,"starfield.design.2a.caption": "中央大厅 · 复合威胁"
+  ,"starfield.design.2b.alt": "展示室内循环路线的俯视分析图"
+  ,"starfield.design.2b.caption": "设施内部 · 环形移动"
+  ,"starfield.design.3.title": "地标递进与视觉引导"
+  ,"starfield.design.3.text": "外部通过研究设施、广场雕像、篝火、疗养院和信号发射器构成连续地标链。进入室内后，绿色中央核心持续透过窗户出现；浅青、橙色与绿色区域则传达不断深入的权限与剧情层级。"
+  ,"starfield.design.3.alt": "通过多条室内视线框定的中央核心地标"
+  ,"starfield.design.3.caption": "中央核心 · 持续可见的地标"
+  ,"starfield.design.4.title": "提前展示、后续回访"
+  ,"starfield.design.4.text": "玻璃墙、上锁门、可见线缆与环绕走廊，会在玩家真正进入前先展示重要房间。重复出现的视角建立空间记忆并暗示后续目标，使最终抵达成为有意义的回访，而不是割裂的新场景。"
+  ,"starfield.design.4.alt": "在可进入前就展示未来目的地的玻璃走廊"
+  ,"starfield.design.4.caption": "玻璃走廊 · 先看见，后进入"
+  ,"starfield.design.5.title": "节奏、环境叙事与最终选择"
+  ,"starfield.design.5.text": "主要战斗之间穿插对话、NPC 互动与环境发现，让玩家获得喘息，并逐步拼出研究所的历史。最终选择——保留移植计划，或释放拥有自我意识的克隆人——让此前积累的空间与叙事信息转化为真正复杂的道德后果。"
+  ,"footer.starfield": "Starfield：What Remains · 个人项目"
+  ,"project.hamsterballing.title": "仓鼠滚动球"
+  ,"project.hamsterballing.navTitle": "仓鼠滚动球"
+  ,"home.work.hamsterballing.imageAlt": "Hamsterballin' Gameplay Trailer 宣传图"
+  ,"home.work.engine.ue5": "UE5"
+  ,"hamster.meta.title": "仓鼠滚动球｜胡子琢"
+  ,"hamster.meta.description": "Hamsterballin' 团队竞速项目中的 Gacha Machine Track 关卡设计、白盒验证与迭代过程。"
+  ,"hamster.fact.role": "关卡设计 / 道具设计 / 程序对接"
+  ,"hamster.fact.development": "42 人团队 / 4 个月 / 80 小时"
+  ,"hamster.fact.gameType": "本地多人竞速 / 街机 / 可爱"
+  ,"hamster.fact.tools": "Unreal Engine 5"
+  ,"hamster.goals.summary": "在高速滚动下保持赛道方向清晰，通过坡度、弯道和机关控制风险节奏，并确保三圈比赛能够稳定闭环返回起点。"
+  ,"hamster.inspiration.intro": "赛道的核心灵感来自《无敌破坏王》中的糖果竞速世界：用高饱和的糖果景观承载高速下坡，并把扭蛋机本身转化为持续改变路线判断的动态障碍。"
+  ,"hamster.inspiration.1.title": "用糖果赛道包装高速下坡"
+  ,"hamster.inspiration.1.text": "《无敌破坏王》的糖果赛道提供了“可爱外观与激烈竞速并存”的方向。我们以大型糖果、鲜艳色块和连续落差建立视觉与速度基调，让玩家在快速下降时仍能清楚判断弯道、坡度和前进方向。"
+  ,"hamster.inspiration.1.alt": "《无敌破坏王》糖果竞速场景中的高速赛道与大型糖果地形"
+  ,"hamster.inspiration.2.title": "让落下的扭蛋成为动态路障"
+  ,"hamster.inspiration.2.text": "扭蛋机持续向赛道投放小球，使同一段下坡不只考验路线记忆。玩家必须在高速下降中预判落点、避开滚动障碍，并在闪避后及时修正速度和入弯角度；障碍因此同时检验反应、控速与过弯稳定性。"
+  ,"hamster.inspiration.2.alt": "《无敌破坏王》糖果工厂中不断产出糖果球的机器"
+  ,"hamster.hero.crumb": "团队项目 · Unreal Engine 5"
+  ,"hamster.hero.lede": "面向本地多人竞速体验的机器内部赛道，通过连续弯道、垂直落差与大型机械地标建立速度感、可读性和路线节奏。"
+  ,"hamster.hero.getGame": "获取游戏"
+  ,"hamster.info.1": "引擎：Unreal Engine 5"
+  ,"hamster.info.2": "团队：SMU Guildhall Cohort 35 · 42 人"
+  ,"hamster.info.3": "职责：Gacha Machine Track 关卡设计"
+  ,"hamster.info.4": "协作：Perforce · Jira · 跨部门迭代"
+  ,"hamster.overview.1": "《仓鼠滚动球》是一款本地多人竞速游戏。我参与 42 人团队开发，并负责扭蛋机赛道的部分机器内部赛道设计。"
+  ,"hamster.overview.2": "我的工作从赛道构思与白盒开始，通过反复试玩检查转弯半径、坡度、视线、速度变化与超车空间，再与关卡负责人、美术和程序对齐，逐步推进到最终呈现。"
+  ,"hamster.pill.1": "赛道白盒"
+  ,"hamster.pill.2": "速度与节奏"
+  ,"hamster.pill.3": "可读性测试"
+  ,"hamster.pill.4": "跨部门迭代"
+  ,"hamster.media.title": "预告片与成品赛道"
+  ,"hamster.video.iframeTitle": "Hamsterballin' Gameplay Trailer"
+  ,"hamster.video.2.iframeTitle": "《仓鼠滚动球》第二支玩法视频"
+  ,"hamster.gallery.1.alt": "围绕大型机械齿轮转弯的 Hamsterballin' 赛道"
+  ,"hamster.gallery.1.caption": "标志性弯道 · 路线识别"
+  ,"hamster.gallery.2.alt": "穿越垂直齿轮竖井的 Hamsterball 赛车"
+  ,"hamster.gallery.2.caption": "齿轮竖井 · 垂直速度感"
+  ,"hamster.gallery.3.alt": "进入倾斜弯道的 Hamsterballin' 赛车"
+  ,"hamster.gallery.3.caption": "倾斜弯道 · 速度控制"
+  ,"hamster.gallery.4.alt": "在陡坡赛道竞速的 Hamsterball 赛车"
+  ,"hamster.gallery.4.caption": "下坡竞速 · 超车压力"
+  ,"hamster.gallery.5.alt": "由大型机械结构围合的弯曲赛道"
+  ,"hamster.gallery.5.caption": "管道弯道 · 视线预告"
+  ,"hamster.gallery.6.alt": "线圈与齿轮包围的 Hamsterballin' 赛道"
+  ,"hamster.gallery.6.caption": "机械核心 · 地标与规模"
+  ,"hamster.process.label": "设计细节"
+  ,"hamster.process.title": "从白盒验证到终局赛道设计"
+  ,"hamster.process.intro": "以下节点展示我如何把最终赛段设计成扭蛋机内部的高难度收尾：通过高差、急弯、动态障碍和三圈闭环，在可读性与终局压力之间取得平衡。"
+  ,"hamster.process.1.title": "局部白盒与驾驶线测试"
+  ,"hamster.process.1.text": "先用简化几何验证连续弯道、轨道宽度和滚动路径，观察玩家是否能提前读懂转向，并在高速状态下保持控制。"
+  ,"hamster.process.1.alt": "Gacha Machine Track 局部白盒弯道测试"
+  ,"hamster.process.1.caption": "早期白盒 · 连续弯道与驾驶线"
+  ,"hamster.process.2.title": "完整赛道与垂直节奏验证"
+  ,"hamster.process.2.text": "将局部模块连接成完整赛道，重点检查爬升、骤降、跳跃和连续高低差是否形成清晰节奏，同时避免路线在复杂机械背景中失去辨识度。"
+  ,"hamster.process.2.alt": "Gacha Machine Track 完整白盒赛道测试"
+  ,"hamster.process.2.caption": "整体白盒 · 高差、跳跃与节奏"
+  ,"hamster.process.3.title": "最终赛段总览：高差与大幅弯道"
+  ,"hamster.process.3.text": "这一段位于扭蛋机赛道末端，是整条赛道对玩家的最终考验。我利用密集的垂直变化和更大幅度的连续转弯持续改变速度与视线，让终局在机械空间中更具强度与辨识度。"
+  ,"hamster.process.3.alt": "在虚幻引擎编辑器中展示扭蛋机最终赛段高差和连续大弯道的总览"
+  ,"hamster.process.3.caption": "最终赛段总览 · 高差、急弯与机械地标"
+  ,"hamster.process.4.title": "三圈闭环与大炮回送"
+  ,"hamster.process.4.text": "由于完整比赛需要连续跑三圈，终点必须重新连接到起点高度。受制作周期限制，团队无法完成原定的机械臂抓取方案，因此改用大炮将玩家发射回起点，在满足闭环需求的同时保留夸张的终局反馈。"
+  ,"hamster.process.4.alt": "从低处仰视连接终点与起点高度的大炮回送结构"
+  ,"hamster.process.4.caption": "三圈闭环 · 以大炮替代机械臂回送"
+  ,"hamster.process.5.title": "触发式齿轮落球"
+  ,"hamster.process.5.text": "赛段开头设置了一个明确的视觉刺激点：玩家经过触发器后，旋转齿轮间会落下与玩家体积相近的小球，迫使玩家即时判断落点并调整行驶路线。"
+  ,"hamster.process.5.alt": "玩家视角下用于触发小球从旋转齿轮间坠落的赛道入口"
+  ,"hamster.process.5.caption": "动态刺激点 · 触发器、齿轮与落球"
+  ,"hamster.process.6.title": "白盒复用：S 型双弯下坡"
+  ,"hamster.process.6.text": "我将白盒阶段验证有效的连续弯道重新应用于成品赛道，组合为向下的 S 型双弯。连续反向转向与下坡加速要求玩家提前修正线路，也让早期测试成果直接服务最终体验。"
+  ,"hamster.process.6.alt": "嵌入大型机械齿轮之间的向下 S 型双弯赛道"
+  ,"hamster.process.6.caption": "白盒复用 · S 型双弯与下坡加速"
+  ,"hamster.process.7.title": "扭蛋流水线终局"
+  ,"hamster.process.7.text": "最后一段穿过多条扭蛋生产流水线，大量滚落的扭蛋形成移动障碍。玩家必须在高速状态下持续规避并驶向末端大炮，将路线判断、速度控制和动态避障集中为赛段高潮。"
+  ,"hamster.process.7.alt": "通往终点大炮并布置大量扭蛋动态障碍的生产流水线赛段"
+  ,"hamster.process.7.caption": "终局考验 · 穿越扭蛋流水线驶向大炮"
+  ,"footer.hamsterballing": "Hamsterballin' · 团队项目"
+  ,"bridge.video.iframeTitle": "《Quake III：Broken Bridge》关卡演示视频"
+}
