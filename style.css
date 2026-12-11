@@ -85,6 +85,7 @@ h1{font-size:clamp(48px,7vw,92px);line-height:.92;margin:0 0 18px;letter-spacing
 .ravenholm-hero{background:linear-gradient(110deg,rgba(16,23,32,.98),rgba(16,23,32,.7)),url("assets/house-of-ravenholm/house-of-ravenholm-10.jpg") center 47%/cover}
 .lockdown-hero{background:linear-gradient(110deg,rgba(16,23,32,.98),rgba(16,23,32,.64)),url("assets/lockdown/lockdown-11.jpg") center 48%/cover}
 .quake3-hero{background:linear-gradient(110deg,rgba(16,23,32,.97),rgba(16,23,32,.58)),url("assets/quake3/quake3-07.jpg") center 43%/cover}
+.dyinglight-hero{background:linear-gradient(110deg,rgba(16,23,32,.98),rgba(16,23,32,.52)),url("assets/dying-light/dying-light-01-rooftops.jpg") center 45%/cover}
 .starfield-hero{background:linear-gradient(110deg,rgba(16,23,32,.98),rgba(16,23,32,.52)),url("assets/starfield/starfield-01-landing-pad.png") center 52%/cover}
 .hamsterballing-hero{background:linear-gradient(110deg,rgba(16,23,32,.98),rgba(16,23,32,.5)),url("assets/hamsterballing/finished-06-gears-and-coils.jpg") center 48%/cover}
 .hamsterballing-hero .page-hero-inner{position:relative;padding-right:260px}.hamster-game-cta{position:absolute;right:26px;top:50%;transform:translateY(-50%);min-width:170px;justify-content:center;text-align:center}.hamster-game-cta:hover,.hamster-game-cta:focus-visible{transform:translateY(-50%) translateY(-2px)}
