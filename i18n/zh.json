@@ -1129,4 +1129,12 @@
   ,"dyinglight.process.2b.caption": "白盒 · 用 NPC 与道具做比例参照"
   ,"dyinglight.process.2c.alt": "白盒阶段的楼顶布局与塔吊"
   ,"dyinglight.process.2c.caption": "白盒 · 楼顶战斗区域的初步布局"
+  ,"dyinglight.process.3.title": "初始玩法"
+  ,"dyinglight.process.3.text": "白盒评审时，教授指出第一阶段的下水道流程太短、可玩内容不足。因此在初始玩法阶段，我扩建了下水道，加入水域、游泳和连续跳跃路段，让玩家在进入大楼之前先完成一段完整的跑酷热身。同时开始实现核心机制：在下水道加入毒池，测试玩家拧动阀门、启动喷淋清除毒气的完整流程；楼体中段的毒池沿用同一套机制，让玩家在攀升途中再次运用。最后，我用触发器驱动塔吊的移动动画，验证跨楼演出在玩法上的可行性。"
+  ,"dyinglight.process.3a.alt": "初始玩法阶段扩建后的下水道整体布局"
+  ,"dyinglight.process.3a.caption": "初始玩法 · 扩建后的下水道总览"
+  ,"dyinglight.process.3b.alt": "楼体中段被喷淋系统覆盖的毒池区域"
+  ,"dyinglight.process.3b.caption": "初始玩法 · 楼体中段的毒池与喷淋"
+  ,"dyinglight.process.3c.alt": "由触发器驱动移动的塔吊"
+  ,"dyinglight.process.3c.caption": "初始玩法 · 触发器驱动的塔吊移动"
 }

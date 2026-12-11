@@ -1129,4 +1129,12 @@
   ,"dyinglight.process.2b.caption": "Whitebox · NPCs and props as scale references"
   ,"dyinglight.process.2c.alt": "Whitebox rooftop layout and the crane"
   ,"dyinglight.process.2c.caption": "Whitebox · Early layout of the rooftop combat area"
+  ,"dyinglight.process.3.title": "Initial Gameplay"
+  ,"dyinglight.process.3.text": "At the whitebox review, my professor pointed out that the first stage in the sewers was too short and lacked playable content. In Initial Gameplay, I expanded the sewers with water areas, swimming, and chained jumping sections so players get a full parkour warm-up before entering the tower. I also began implementing the core mechanics: adding a toxic pool to the sewers to test the full loop of turning a valve and triggering the sprinklers to clear the gas, and reusing the same mechanic for a toxic pool partway up the building. Finally, I drove the crane's movement animation with a trigger to prove the crossing set piece worked in gameplay."
+  ,"dyinglight.process.3a.alt": "Overall layout of the expanded sewers in Initial Gameplay"
+  ,"dyinglight.process.3a.caption": "Initial Gameplay · Overview of the expanded sewers"
+  ,"dyinglight.process.3b.alt": "Toxic pool partway up the building, covered by the sprinkler system"
+  ,"dyinglight.process.3b.caption": "Initial Gameplay · Mid-building toxic pool and sprinklers"
+  ,"dyinglight.process.3c.alt": "Crane moved by a trigger"
+  ,"dyinglight.process.3c.caption": "Initial Gameplay · Trigger-driven crane movement"
 }
