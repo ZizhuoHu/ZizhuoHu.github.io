@@ -1171,4 +1171,12 @@
   ,"dyinglight.process.4.return.text": "我原本还计划在竞技场战斗结束后，让玩家通过滑索回到另一栋楼的楼顶，最后经由传送门回到起点，形成首尾相接的环线。这一构想在最终版本中没有保留。"
   ,"dyinglight.process.4.return.alt": "从楼顶通往另一栋楼的滑索"
   ,"dyinglight.process.4.return.caption": "撤离构想 · 滑索返回另一栋楼"
+  ,"dyinglight.process.5.title": "美术阶段"
+  ,"dyinglight.process.5.text": "美术阶段的工作是持续为这座城市添砖加瓦，让它显得更真实、更可信。我调整了部分建筑的布局，让街区更紧凑，楼与楼之间的关系更自然；街道上加入翻倒的大巴、堵塞的车辆和路障，远处加入浓烟、火光与雾气等特效。目标是让整座城市看起来已经陷落，成为一片被封锁的隔离区，同时保证这些布置不影响已经锁定的跑酷路线与战斗空间。"
+  ,"dyinglight.process.5a.alt": "雾气与浓烟笼罩下的城市天际线"
+  ,"dyinglight.process.5a.caption": "美术 · 陷落城市的天际线"
+  ,"dyinglight.process.5b.alt": "塔吊下方翻倒的大巴、堵塞的车辆与烟雾"
+  ,"dyinglight.process.5b.caption": "美术 · 塔吊下方被遗弃的街道"
+  ,"dyinglight.process.5c.alt": "布置完成的楼顶竞技场与广告牌"
+  ,"dyinglight.process.5c.caption": "美术 · 楼顶竞技场的环境布置"
 }
